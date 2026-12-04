@@ -1,0 +1,8 @@
+{
+  "conditions": 98,
+  "max_inner_gradient": 9.671265524535677e-13,
+  "full_marginal_histogram_fixed": true,
+  "joint_coefficient_label_histogram_fixed": true,
+  "source_population_fixed": true,
+  "elapsed_seconds": 50.27999997138977
+}

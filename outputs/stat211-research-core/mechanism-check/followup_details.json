@@ -1,0 +1,518 @@
+{
+  "analysis_plan_sha256": "e6cd025f4015f55e08b93150d7f467c0df0ffacaecc1e4183f94c6ce447758f5",
+  "analysis_plan_unchanged": true,
+  "source_sha256": {
+    "outputs\\heterogeneity-pilot\\extension\\alignment_core.py": "09b54be4c632597fd346aa9cc2eaac84d2fe3e1d55442188dcad39b78980b2c4",
+    "outputs\\heterogeneity-pilot\\extension\\run_label_matched.py": "976617eab00467c6c1e0f30a710990f6bd3b776b0c7d088c63249dd6da1a58b9",
+    "outputs\\heterogeneity-pilot\\extension\\label_matched\\summary.csv": "51da5bb9de6f5c600f3615ddd42a0d91fd4027a2a105e2242ea4f05da818268f",
+    "outputs\\heterogeneity-pilot\\extension\\label_matched\\endpoint_low_risk_within_label_5.npz": "ef9889e390a3f927d3d4c63f1ee4bd021a09078becadba04851e30cceb994d95",
+    "outputs\\heterogeneity-pilot\\extension\\label_matched\\endpoint_high_risk_within_label_0.npz": "b7fba0913e5b7d4eaefdfda76e44c226ffa27c10d5099f8c4d0e481a88f5ae9c",
+    "work\\heterogeneity\\cs-training.csv": "1bd46da486a5708c58c7b01a034fae2a13b327f6f7b62ea7ba4fe3b5824b24ac"
+  },
+  "scope": "Exactly four pre-specified conditions; no step-size, feature-combination or seed search.",
+  "population_n": 18357,
+  "parameter_dimension": 11,
+  "all_classifier_columns_retained": true,
+  "lambda": 0.054475132102195345,
+  "mean_coefficient": 5.0,
+  "second_moment_coefficient": 100.00544780998038,
+  "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+  "joint_coefficient_label_counts": [
+    2089,
+    2500,
+    6268,
+    7500
+  ],
+  "baseline_gradient_maxabs": 5.53595580835009e-13,
+  "independent_baseline_gradient_maxabs": 1.1449174941446927e-16,
+  "independent_baseline_parameter_distance": 3.3763212327404155e-12,
+  "original_full_response": {
+    "saved_outcome": "two_cycle",
+    "saved_tail_step_gap": 0.4072623458439271,
+    "fixed_root_role": "diagnostic_midpoint_root",
+    "saved_fixed_root_spectrum": {
+      "raw_map_rho": 4.389102187577251,
+      "raw_map_eigenvalues": [
+        {
+          "real": -4.389102187577251,
+          "imag": 0.0
+        },
+        {
+          "real": -2.699860800317395,
+          "imag": 0.0
+        },
+        {
+          "real": -1.2813670411252258,
+          "imag": 0.0
+        },
+        {
+          "real": -0.0,
+          "imag": 0.0
+        },
+        {
+          "real": -0.0,
+          "imag": 0.0
+        },
+        {
+          "real": -0.0,
+          "imag": 0.0
+        },
+        {
+          "real": -0.0,
+          "imag": 0.0
+        },
+        {
+          "real": -0.0,
+          "imag": 0.0
+        },
+        {
+          "real": -0.0,
+          "imag": 0.0
+        },
+        {
+          "real": -0.0,
+          "imag": 0.0
+        },
+        {
+          "real": -0.0,
+          "imag": 0.0
+        }
+      ],
+      "deployment_map_rho": 0.8,
+      "deployment_map_eigenvalues": [
+        {
+          "real": 0.8,
+          "imag": 0.0
+        },
+        {
+          "real": 0.8,
+          "imag": 0.0
+        },
+        {
+          "real": 0.8,
+          "imag": 0.0
+        },
+        {
+          "real": 0.8,
+          "imag": 0.0
+        },
+        {
+          "real": 0.8,
+          "imag": 0.0
+        },
+        {
+          "real": 0.8,
+          "imag": 0.0
+        },
+        {
+          "real": 0.8,
+          "imag": 0.0
+        },
+        {
+          "real": 0.8,
+          "imag": 0.0
+        },
+        {
+          "real": 0.5437265917749552,
+          "imag": 0.0
+        },
+        {
+          "real": 0.26002783993652107,
+          "imag": 0.0
+        },
+        {
+          "real": -0.07782043751545042,
+          "imag": 0.0
+        }
+      ],
+      "stationarity_maxabs": 1.210418484193232e-13
+    }
+  },
+  "conditions": [
+    {
+      "name": "freeze_utilization",
+      "response_features": [
+        5,
+        7
+      ],
+      "deployment_eta": 1.0,
+      "outcome": "two_cycle",
+      "updates": 41,
+      "tail_max_raw_G_gap": 0.3529642244614864,
+      "tail_min_deployment_gap": 0.35296422445945913,
+      "tail_max_deployment_gap": 0.3529642244614864,
+      "tail_max_deployment_two_step_gap": 7.074232233724204e-11,
+      "final_cold_raw_G_residual": 0.3529642244603196,
+      "final_cycle_closure_from_theta": 1.8162910277419653e-13,
+      "final_cycle_closure_from_previous": 4.634385755538784e-13,
+      "max_inner_gradient": 1.1639257266327085e-13,
+      "endpoint_file": "work\\mechanism_check\\followup\\endpoint_freeze_utilization.npz",
+      "cold_checks": {
+        "final": {
+          "independent_gradient_maxabs": 9.020562075079397e-17,
+          "independent_iterations": 7,
+          "primary_gradient_maxabs": 2.0430727422360295e-13,
+          "primary_independent_parameter_distance": 2.1998734423386127e-12,
+          "primary_independent_objective_difference": 1.1102230246251565e-16
+        },
+        "previous": {
+          "independent_gradient_maxabs": 2.8449465006019636e-16,
+          "independent_iterations": 7,
+          "primary_gradient_maxabs": 8.363882503248377e-14,
+          "primary_independent_parameter_distance": 4.481631723347601e-13,
+          "primary_independent_objective_difference": 1.1102230246251565e-16
+        }
+      },
+      "distance_to_original_full_response_fixed_root": 0.25274085777152827,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_coefficient_label_counts": [
+        2089,
+        2500,
+        6268,
+        7500
+      ],
+      "endpoint_fixed_point_derivative_approx": null
+    },
+    {
+      "name": "freeze_open_credit_lines",
+      "response_features": [
+        0,
+        7
+      ],
+      "deployment_eta": 1.0,
+      "outcome": "two_cycle",
+      "updates": 57,
+      "tail_max_raw_G_gap": 0.40650458888537516,
+      "tail_min_deployment_gap": 0.4065045400744744,
+      "tail_max_deployment_gap": 0.40650458888537516,
+      "tail_max_deployment_two_step_gap": 8.32772993756599e-08,
+      "final_cold_raw_G_residual": 0.40650456606530916,
+      "final_cycle_closure_from_theta": 4.04621954924495e-09,
+      "final_cycle_closure_from_previous": 2.2675595502202577e-12,
+      "max_inner_gradient": 3.016482463119585e-13,
+      "endpoint_file": "work\\mechanism_check\\followup\\endpoint_freeze_open_credit_lines.npz",
+      "cold_checks": {
+        "final": {
+          "independent_gradient_maxabs": 1.3530843112619095e-16,
+          "independent_iterations": 7,
+          "primary_gradient_maxabs": 9.099802075057672e-13,
+          "primary_independent_parameter_distance": 8.091099875249725e-12,
+          "primary_independent_objective_difference": 1.1102230246251565e-16
+        },
+        "previous": {
+          "independent_gradient_maxabs": 1.491862189340054e-16,
+          "independent_iterations": 7,
+          "primary_gradient_maxabs": 1.0541914563511057e-14,
+          "primary_independent_parameter_distance": 2.403416686740189e-13,
+          "primary_independent_objective_difference": 1.1102230246251565e-16
+        }
+      },
+      "distance_to_original_full_response_fixed_root": 0.3319165627307144,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_coefficient_label_counts": [
+        2089,
+        2500,
+        6268,
+        7500
+      ],
+      "endpoint_fixed_point_derivative_approx": null
+    },
+    {
+      "name": "freeze_real_estate_lines",
+      "response_features": [
+        0,
+        5
+      ],
+      "deployment_eta": 1.0,
+      "outcome": "two_cycle",
+      "updates": 53,
+      "tail_max_raw_G_gap": 0.39658534513568633,
+      "tail_min_deployment_gap": 0.3965852900217102,
+      "tail_max_deployment_gap": 0.39658534513568633,
+      "tail_max_deployment_two_step_gap": 9.307755889423499e-08,
+      "final_cold_raw_G_residual": 0.3965853187188885,
+      "final_cycle_closure_from_theta": 3.5320637465674654e-09,
+      "final_cycle_closure_from_previous": 1.2447182882254006e-12,
+      "max_inner_gradient": 5.43759915566655e-13,
+      "endpoint_file": "work\\mechanism_check\\followup\\endpoint_freeze_real_estate_lines.npz",
+      "cold_checks": {
+        "final": {
+          "independent_gradient_maxabs": 1.0061396160665481e-16,
+          "independent_iterations": 7,
+          "primary_gradient_maxabs": 4.0819344432341254e-14,
+          "primary_independent_parameter_distance": 2.214336781193305e-13,
+          "primary_independent_objective_difference": 0.0
+        },
+        "previous": {
+          "independent_gradient_maxabs": 1.5612511283791264e-16,
+          "independent_iterations": 7,
+          "primary_gradient_maxabs": 6.162063047321364e-14,
+          "primary_independent_parameter_distance": 3.1464232738022906e-13,
+          "primary_independent_objective_difference": 0.0
+        }
+      },
+      "distance_to_original_full_response_fixed_root": 0.3323890904490538,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_coefficient_label_counts": [
+        2089,
+        2500,
+        6268,
+        7500
+      ],
+      "endpoint_fixed_point_derivative_approx": null
+    },
+    {
+      "name": "partial_deployment_0.2",
+      "response_features": [
+        0,
+        5,
+        7
+      ],
+      "deployment_eta": 0.2,
+      "outcome": "fixed",
+      "updates": 51,
+      "tail_max_raw_G_gap": 8.558666583050227e-07,
+      "tail_min_deployment_gap": 2.2974493996915093e-08,
+      "tail_max_deployment_gap": 1.7117333166053207e-07,
+      "tail_max_deployment_two_step_gap": 3.851400035179113e-07,
+      "final_cold_raw_G_residual": 9.18979763176786e-08,
+      "final_cycle_closure_from_theta": 4.135408927370853e-08,
+      "final_cycle_closure_from_previous": 2.6966241909748183e-16,
+      "max_inner_gradient": 1.2486192635385862e-13,
+      "endpoint_file": "work\\mechanism_check\\followup\\endpoint_partial_deployment_0.2.npz",
+      "cold_checks": {
+        "final": {
+          "independent_gradient_maxabs": 1.3877787807814457e-16,
+          "independent_iterations": 7,
+          "primary_gradient_maxabs": 2.954945316213653e-13,
+          "primary_independent_parameter_distance": 3.5440708119929265e-12,
+          "primary_independent_objective_difference": 0.0
+        },
+        "previous": {
+          "independent_gradient_maxabs": 1.196959198423997e-16,
+          "independent_iterations": 7,
+          "primary_gradient_maxabs": 2.954875927274614e-13,
+          "primary_independent_parameter_distance": 3.543950263577259e-12,
+          "primary_independent_objective_difference": 1.1102230246251565e-16
+        }
+      },
+      "distance_to_original_full_response_fixed_root": 9.189795110868125e-08,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_coefficient_label_counts": [
+        2089,
+        2500,
+        6268,
+        7500
+      ],
+      "original_full_G_fixed_residual": 9.18979763176786e-08,
+      "original_full_response_fixed_root_spectrum": {
+        "raw_map_rho": 4.389102187577251,
+        "raw_map_eigenvalues": [
+          {
+            "real": -4.389102187577251,
+            "imag": 0.0
+          },
+          {
+            "real": -2.699860800317395,
+            "imag": 0.0
+          },
+          {
+            "real": -1.2813670411252258,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          }
+        ],
+        "deployment_map_rho": 0.8,
+        "deployment_map_eigenvalues": [
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.5437265917749552,
+            "imag": 0.0
+          },
+          {
+            "real": 0.26002783993652107,
+            "imag": 0.0
+          },
+          {
+            "real": -0.07782043751545042,
+            "imag": 0.0
+          }
+        ],
+        "stationarity_maxabs": 1.210418484193232e-13
+      },
+      "partial_deployment_fixed_points_preserved": true,
+      "endpoint_fixed_point_derivative_approx": {
+        "raw_map_rho": 4.389103416071101,
+        "raw_map_eigenvalues": [
+          {
+            "real": -4.389103416071101,
+            "imag": 0.0
+          },
+          {
+            "real": -2.6998615656679283,
+            "imag": 0.0
+          },
+          {
+            "real": -1.2813674069213001,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          },
+          {
+            "real": -0.0,
+            "imag": 0.0
+          }
+        ],
+        "deployment_map_rho": 0.8,
+        "deployment_map_eigenvalues": [
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.8,
+            "imag": 0.0
+          },
+          {
+            "real": 0.5437265186157403,
+            "imag": 0.0
+          },
+          {
+            "real": 0.2600276868664144,
+            "imag": 0.0
+          },
+          {
+            "real": -0.07782068321422021,
+            "imag": 0.0
+          }
+        ],
+        "stationarity_maxabs": 1.539400049620221e-08
+      }
+    }
+  ],
+  "interpretation_limits": [
+    "Feature removal changes the response mechanism, although the scalar coefficient histogram and label counts stay fixed.",
+    "The scoring model still fits all original features and the intercept.",
+    "Partial deployment is a standard fixed-point-preserving technique, not a new algorithm.",
+    "Local stability at the saved root does not establish its uniqueness or a global basin theorem.",
+    "All results use one fixed historical population, one response list and one initial model."
+  ],
+  "elapsed_seconds": 2.252995491027832,
+  "independent_cold_start_solves": 9,
+  "independent_max_gradient": 2.8449465006019636e-16,
+  "source_files_unchanged": true,
+  "all_four_planned_conditions_reported": true,
+  "runner_sha256": "629fd52cdf9d2c10411c6bb95de124be31374e9efcaa3104a580638287ca3893"
+}

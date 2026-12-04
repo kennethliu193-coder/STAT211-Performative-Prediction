@@ -1,0 +1,31 @@
+{
+  "question": "Does response-data assignment change RRM stability when the entire susceptibility histogram is fixed?",
+  "p": 0.25,
+  "actual_p": 0.24998638121697445,
+  "responders": 4589,
+  "n": 18357,
+  "means": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    60.0,
+    100.0
+  ],
+  "assignments": [
+    "high_baseline_score",
+    "low_baseline_score",
+    "near_boundary",
+    "far_from_boundary",
+    "random_0",
+    "random_1",
+    "random_2",
+    "random_3",
+    "random_4",
+    "random_5"
+  ],
+  "round_budget": 300,
+  "lambda": 0.054475132102195345,
+  "scores_fixed_before_screen": true,
+  "note": "Exploratory screen; not a public preregistration. All assignments and strengths retained."
+}

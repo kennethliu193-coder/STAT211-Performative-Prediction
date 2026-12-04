@@ -1,0 +1,27 @@
+{
+  "analysis_plan_sha256": "c38df9cb3da3984ffe7474ec18a2b265882f4d5de22a76d24cd6b8f6207161bd",
+  "source_sha256": {
+    "work/history_mixing/run_experiment.py": "cb4d571762055f318bb5c93ff47741aeb476397958e813bf548e8f30a7464b15",
+    "work/history_mixing/analysis_plan.json": "c38df9cb3da3984ffe7474ec18a2b265882f4d5de22a76d24cd6b8f6207161bd",
+    "outputs/heterogeneity-pilot/extension/alignment_core.py": "09b54be4c632597fd346aa9cc2eaac84d2fe3e1d55442188dcad39b78980b2c4",
+    "outputs/heterogeneity-pilot/extension/label_matched/summary.csv": "51da5bb9de6f5c600f3615ddd42a0d91fd4027a2a105e2242ea4f05da818268f",
+    "outputs/heterogeneity-pilot/extension/label_matched/endpoint_low_risk_within_label_5.npz": "ef9889e390a3f927d3d4c63f1ee4bd021a09078becadba04851e30cceb994d95",
+    "work/heterogeneity/cs-training.csv": "1bd46da486a5708c58c7b01a034fae2a13b327f6f7b62ea7ba4fe3b5824b24ac",
+    "work/mechanism_check/followup/endpoint_partial_deployment_0.2.npz": "f1482a565dbc6ed5a6dbde6900696e4c064c16f83322727b59e41276034874d3",
+    "outputs/delay-response-experiment/endpoint_delay_0_eta_1.npz": "4033f31b27059378696d7e715e39905edffd0a3cc6472b8e2cc5207ab940b38d"
+  },
+  "n": 18357,
+  "dimension": 11,
+  "lambda": 0.054475132102195345,
+  "baseline_gradient": 5.53595580835009e-13,
+  "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+  "joint_counts": [
+    2089,
+    2500,
+    6268,
+    7500
+  ],
+  "norm_bound": 5.044621451316028,
+  "saved_root_G_residual": 3.4162755974800128e-12,
+  "startup": "Available-history warmup: k=min(window,t+1), use only theta[t],...,theta[t-k+1], renormalize the first k nominal weights. No invented negative-time data."
+}

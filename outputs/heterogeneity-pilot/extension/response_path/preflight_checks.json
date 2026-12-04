@@ -1,0 +1,158 @@
+{
+  "population_n": 18357,
+  "dimension": 11,
+  "lambda": 0.054475132102195345,
+  "baseline_gradient": 5.53595580835009e-13,
+  "population_features_sha256": "966c268fabeb848b0239d0494dcbda6df800decb01a57e06b5c6485c9d3e082a",
+  "population_labels_sha256": "a714b1467778f41fd321a05fb6bca0f188d998281df2e547a642bf71cb44f783",
+  "baseline_theta_sha256": "e8cc68f80cf350e4206c0f9fd68e80e241e24b8f490c33f981d35e2da22121a6",
+  "endpoint_reconstruction": {
+    "low_risk_within_label": {
+      "responders": 4589,
+      "positive_responders": 2089,
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "mask_sha256": "b3f1b90d793299469b020b61c7e12913d4e482bec7dca8ec4403d7fd6cd03c2d",
+      "histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "coefficient_mean": 5.0,
+      "coefficient_m2": 100.00544780998038,
+      "coefficient_label_moment": 2.276095009806058,
+      "responder_baseline_linear_score_mean": -0.6423842136557135,
+      "responder_baseline_predicted_probability_mean": 0.3469101584064635,
+      "coefficient_margin_covariance": -3.1572262113928624,
+      "responder_baseline_residual": -0.10830884355474807,
+      "baseline_distance_to_saved_zero_feedback": 3.3773583573665005e-12,
+      "reference_outcome": "two_cycle"
+    },
+    "high_risk_within_label": {
+      "responders": 4589,
+      "positive_responders": 2089,
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "mask_sha256": "53c15307b6343dab93ef3045571759a787b0a7552782a77cdf87e22964dbc3f6",
+      "histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "coefficient_mean": 5.0,
+      "coefficient_m2": 100.0054478099804,
+      "coefficient_label_moment": 2.276095009806058,
+      "responder_baseline_linear_score_mean": 0.8501991316902249,
+      "responder_baseline_predicted_probability_mean": 0.5881091739059231,
+      "coefficient_margin_covariance": 4.30569051533683,
+      "responder_baseline_residual": 0.13289017194471142,
+      "baseline_distance_to_saved_zero_feedback": 3.3773583573665005e-12,
+      "reference_outcome": "fixed"
+    }
+  },
+  "label_groups": [
+    {
+      "label": 1,
+      "responders_per_endpoint": 2089,
+      "shared_responders": 0,
+      "removable_low_only": 2089,
+      "addable_high_only": 2089,
+      "removal_order_sha256": "95b28a313b601b3f38942046d27c1ea817782ef994f2d866ed747ee239ba7340",
+      "addition_order_sha256": "c0e3237c85225cdd8071facc611b55bb5aa905d5fa0e75fc0075fe4169e086f9"
+    },
+    {
+      "label": 0,
+      "responders_per_endpoint": 2500,
+      "shared_responders": 0,
+      "removable_low_only": 2500,
+      "addable_high_only": 2500,
+      "removal_order_sha256": "8324a03c583eb6913eef4af348ffab052bff7e6b15553e3df60474575ba0ed02",
+      "addition_order_sha256": "4f9bad0946e92d46c31dfab922cd4aa88a8a7aa9cb2edb5ce3ddeea2bc4cc88b"
+    }
+  ],
+  "midpoint_invariants": [
+    {
+      "alpha": 0.25,
+      "label_group_replacements": [
+        {
+          "label": 1,
+          "replacement_count": 522,
+          "eligible": 2089,
+          "actual_group_replacement_fraction": 0.2498803255146003
+        },
+        {
+          "label": 0,
+          "replacement_count": 625,
+          "eligible": 2500,
+          "actual_group_replacement_fraction": 0.25
+        }
+      ],
+      "actual_overall_replacement_fraction": 0.24994552190019612,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "mask_sha256": "bc922cf934ee080874ab586ed24c4b44687970d9f1707e47d920a9d5772d637b",
+      "histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "coefficient_mean": 5.0,
+      "coefficient_m2": 100.0054478099804,
+      "coefficient_label_moment": 2.276095009806058,
+      "responder_baseline_linear_score_mean": -0.29636552800392085,
+      "responder_baseline_predicted_probability_mean": 0.40697970324933297,
+      "coefficient_margin_covariance": -1.4271327831338994,
+      "responder_baseline_residual": -0.048239298711878625
+    },
+    {
+      "alpha": 0.5,
+      "label_group_replacements": [
+        {
+          "label": 1,
+          "replacement_count": 1045,
+          "eligible": 2089,
+          "actual_group_replacement_fraction": 0.5002393489707995
+        },
+        {
+          "label": 0,
+          "replacement_count": 1250,
+          "eligible": 2500,
+          "actual_group_replacement_fraction": 0.5
+        }
+      ],
+      "actual_overall_replacement_fraction": 0.5001089561996077,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "mask_sha256": "facc08e2bfdca5cab1b24776580d9b25b5ca011f25d18b7b77666ecd85b9d365",
+      "histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "coefficient_mean": 4.999999999999999,
+      "coefficient_m2": 100.0054478099804,
+      "coefficient_label_moment": 2.276095009806058,
+      "responder_baseline_linear_score_mean": 0.09508395945125526,
+      "responder_baseline_predicted_probability_mean": 0.46783133442271047,
+      "coefficient_margin_covariance": 0.5301146541419814,
+      "responder_baseline_residual": 0.01261233246149894
+    },
+    {
+      "alpha": 0.75,
+      "label_group_replacements": [
+        {
+          "label": 1,
+          "replacement_count": 1567,
+          "eligible": 2089,
+          "actual_group_replacement_fraction": 0.7501196744853997
+        },
+        {
+          "label": 0,
+          "replacement_count": 1875,
+          "eligible": 2500,
+          "actual_group_replacement_fraction": 0.75
+        }
+      ],
+      "actual_overall_replacement_fraction": 0.7500544780998039,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "mask_sha256": "d84e409f1d6b275be87867f36ca4fffd583a7281ea6582c82f3c1b5242b8fb92",
+      "histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "coefficient_mean": 5.0,
+      "coefficient_m2": 100.0054478099804,
+      "coefficient_label_moment": 2.276095009806058,
+      "responder_baseline_linear_score_mean": 0.4908489545594651,
+      "responder_baseline_predicted_probability_mean": 0.5284571952773691,
+      "coefficient_margin_covariance": 2.508939629683031,
+      "responder_baseline_residual": 0.07323819331615757
+    }
+  ],
+  "plan_sha256": "2b19244a96badeb087e05346da8d7a1fdd6c4bf86f54136dcf7fab1af9a3bd1c",
+  "context_sha256": "5bda42485fbc851eba49c45ca5380e6702693a58f48917788976f6f1a7237646",
+  "all_preflight_checks_passed": true
+}

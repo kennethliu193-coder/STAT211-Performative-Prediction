@@ -1,0 +1,574 @@
+{
+  "status": "passed",
+  "method": "Independent raw-data preparation, per-column feedback and cold-start Armijo Newton; no primary numerical core import.",
+  "main_summary_sha256": "026c9bccc318d4b22b408a8a3e47d38138621a30a8d09e7587c239887a72e1f6",
+  "all_24_conditions_checked": true,
+  "sources_unchanged": true,
+  "raw_data_hash_verified": true,
+  "population_and_response_list_independently_reconstructed": true,
+  "baseline_parameter_distance": 3.3763094381331073e-12,
+  "root_jacobian_max_entry_difference": 4.440892098500626e-16,
+  "root_stationarity_maxabs": 1.2104314946193018e-13,
+  "independent_root_G_residual": 7.954968196323748e-13,
+  "independent_central_difference_J_checks": [
+    {
+      "h": 1e-05,
+      "max_entry_error": 2.3457434839002644e-07,
+      "relative_frobenius_error": 4.38882543934044e-08,
+      "cold_start_fits": 22
+    },
+    {
+      "h": 5e-06,
+      "max_entry_error": 5.8641870026576726e-08,
+      "relative_frobenius_error": 1.097191070843224e-08,
+      "cold_start_fits": 22
+    }
+  ],
+  "independent_cold_start_solves": 182,
+  "max_independent_inner_gradient": 2.6020852139652106e-16,
+  "max_sampled_primary_fit_gradient_recomputed": 9.277778198479858e-13,
+  "max_independent_refit_parameter_distance": 8.362220452772082e-12,
+  "cases": [
+    {
+      "case": "delay_0_eta_0.05",
+      "updates": 182,
+      "recurrence_error": 1.04789359901401e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        1,
+        91,
+        182
+      ],
+      "max_independent_refit_parameter_distance": 3.5443364809137188e-12,
+      "independent_final_raw_G_residual": 5.69964969769401e-07,
+      "local_spectral_radius": 0.95,
+      "classification": {
+        "declared_outcome": "fixed",
+        "fixed_point_checks_passed": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_0_eta_0.1",
+      "updates": 94,
+      "recurrence_error": 1.0014929874194902e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        1,
+        47,
+        94
+      ],
+      "max_independent_refit_parameter_distance": 3.5443608632678035e-12,
+      "independent_final_raw_G_residual": 3.429981327390807e-07,
+      "local_spectral_radius": 0.9,
+      "classification": {
+        "declared_outcome": "fixed",
+        "fixed_point_checks_passed": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_0_eta_0.2",
+      "updates": 51,
+      "recurrence_error": 1.0110648867761608e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        1,
+        25,
+        51
+      ],
+      "max_independent_refit_parameter_distance": 3.544026792773595e-12,
+      "independent_final_raw_G_residual": 9.189797645231955e-08,
+      "local_spectral_radius": 0.8,
+      "classification": {
+        "declared_outcome": "fixed",
+        "fixed_point_checks_passed": true
+      },
+      "original_eta_point2_trajectory_distance": 2.7697034724960424e-16
+    },
+    {
+      "case": "delay_0_eta_0.3",
+      "updates": 36,
+      "recurrence_error": 1.153297605929378e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        1,
+        18,
+        36
+      ],
+      "max_independent_refit_parameter_distance": 3.54454145566814e-12,
+      "independent_final_raw_G_residual": 2.8144935952817966e-08,
+      "local_spectral_radius": 0.7,
+      "classification": {
+        "declared_outcome": "fixed",
+        "fixed_point_checks_passed": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_0_eta_0.4",
+      "updates": 68,
+      "recurrence_error": 1.0007415106216802e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        1,
+        34,
+        67,
+        68
+      ],
+      "max_independent_refit_parameter_distance": 6.124880440506405e-13,
+      "independent_final_raw_G_residual": 0.35269154821909027,
+      "local_spectral_radius": 1.1556408750309013,
+      "classification": {
+        "declared_outcome": "periodic",
+        "period": 2,
+        "max_periodic_state_error": 6.772117678435658e-08,
+        "minimum_adjacent_state_gap": 0.14107661902864846,
+        "max_independent_cycle_closure": 8.404089507110518e-14
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_0_eta_1",
+      "updates": 77,
+      "recurrence_error": 2.7755575615628914e-17,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        1,
+        38,
+        76,
+        77
+      ],
+      "max_independent_refit_parameter_distance": 8.360490679597679e-12,
+      "independent_final_raw_G_residual": 0.4072623244564393,
+      "local_spectral_radius": 4.389102187577251,
+      "classification": {
+        "declared_outcome": "periodic",
+        "period": 2,
+        "max_periodic_state_error": 8.040875062835296e-08,
+        "minimum_adjacent_state_gap": 0.40726230157838955,
+        "max_independent_cycle_closure": 1.5736252554892927e-11
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_1_eta_0.05",
+      "updates": 184,
+      "recurrence_error": 1.0477500027681816e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        1,
+        2,
+        92,
+        184
+      ],
+      "max_independent_refit_parameter_distance": 3.544379969171947e-12,
+      "independent_final_raw_G_residual": 5.702754046117864e-07,
+      "local_spectral_radius": 0.95,
+      "classification": {
+        "declared_outcome": "fixed",
+        "fixed_point_checks_passed": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_1_eta_0.1",
+      "updates": 97,
+      "recurrence_error": 1.0110625615135235e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        1,
+        2,
+        48,
+        97
+      ],
+      "max_independent_refit_parameter_distance": 3.5439756796195036e-12,
+      "independent_final_raw_G_residual": 3.143913163361169e-07,
+      "local_spectral_radius": 0.9,
+      "classification": {
+        "declared_outcome": "fixed",
+        "fixed_point_checks_passed": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_1_eta_0.2",
+      "updates": 169,
+      "recurrence_error": 1.0104764247564901e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        1,
+        2,
+        84,
+        169
+      ],
+      "max_independent_refit_parameter_distance": 3.5450032188617166e-12,
+      "independent_final_raw_G_residual": 4.986079600303297e-07,
+      "local_spectral_radius": 0.9369207210407137,
+      "classification": {
+        "declared_outcome": "fixed",
+        "fixed_point_checks_passed": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_1_eta_0.3",
+      "updates": 1500,
+      "recurrence_error": 1.4951112578476855e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        1,
+        2,
+        750,
+        1500
+      ],
+      "max_independent_refit_parameter_distance": 6.124880440506405e-13,
+      "independent_final_raw_G_residual": 0.3500762230379998,
+      "local_spectral_radius": 1.1474888479951229,
+      "classification": {
+        "declared_outcome": "budget",
+        "budget_not_called_divergence": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_1_eta_0.4",
+      "updates": 1500,
+      "recurrence_error": 1.5011122659325205e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        1,
+        2,
+        750,
+        1500
+      ],
+      "max_independent_refit_parameter_distance": 6.124880440506405e-13,
+      "independent_final_raw_G_residual": 0.3897052421315325,
+      "local_spectral_radius": 1.3250059905641565,
+      "classification": {
+        "declared_outcome": "budget",
+        "budget_not_called_divergence": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_1_eta_1",
+      "updates": 126,
+      "recurrence_error": 2.7755575615628914e-17,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        1,
+        2,
+        63,
+        122,
+        123,
+        124,
+        125,
+        126
+      ],
+      "max_independent_refit_parameter_distance": 8.362220452772082e-12,
+      "independent_final_raw_G_residual": 0.40726232465018286,
+      "local_spectral_radius": 2.095018421775153,
+      "classification": {
+        "declared_outcome": "periodic",
+        "period": 4,
+        "max_periodic_state_error": 9.883423494306402e-08,
+        "minimum_adjacent_state_gap": 0.40726230157838955,
+        "max_independent_cycle_closure": 1.330534004518623e-09
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_2_eta_0.05",
+      "updates": 186,
+      "recurrence_error": 1.0198072719619676e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        2,
+        3,
+        93,
+        186
+      ],
+      "max_independent_refit_parameter_distance": 3.5440218065549357e-12,
+      "independent_final_raw_G_residual": 5.743610686549892e-07,
+      "local_spectral_radius": 0.95,
+      "classification": {
+        "declared_outcome": "fixed",
+        "fixed_point_checks_passed": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_2_eta_0.1",
+      "updates": 102,
+      "recurrence_error": 1.0103205295858529e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        2,
+        3,
+        51,
+        102
+      ],
+      "max_independent_refit_parameter_distance": 3.544504820837268e-12,
+      "independent_final_raw_G_residual": 2.8562420645649205e-07,
+      "local_spectral_radius": 0.9,
+      "classification": {
+        "declared_outcome": "fixed",
+        "fixed_point_checks_passed": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_2_eta_0.2",
+      "updates": 1500,
+      "recurrence_error": 1.18774731498903e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        2,
+        3,
+        750,
+        1500
+      ],
+      "max_independent_refit_parameter_distance": 6.124880440506405e-13,
+      "independent_final_raw_G_residual": 0.3884831767446845,
+      "local_spectral_radius": 1.080384060811412,
+      "classification": {
+        "declared_outcome": "budget",
+        "budget_not_called_divergence": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_2_eta_0.3",
+      "updates": 1500,
+      "recurrence_error": 1.688662199466889e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        2,
+        3,
+        750,
+        1500
+      ],
+      "max_independent_refit_parameter_distance": 6.124880440506405e-13,
+      "independent_final_raw_G_residual": 0.32620359936733256,
+      "local_spectral_radius": 1.2058210150554052,
+      "classification": {
+        "declared_outcome": "budget",
+        "budget_not_called_divergence": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_2_eta_0.4",
+      "updates": 1500,
+      "recurrence_error": 1.4686870114880517e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        2,
+        3,
+        750,
+        1500
+      ],
+      "max_independent_refit_parameter_distance": 6.124880440506405e-13,
+      "independent_final_raw_G_residual": 0.37776970609065186,
+      "local_spectral_radius": 1.3018193126509625,
+      "classification": {
+        "declared_outcome": "budget",
+        "budget_not_called_divergence": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_2_eta_1",
+      "updates": 176,
+      "recurrence_error": 2.7755575615628914e-17,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        2,
+        3,
+        88,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        176
+      ],
+      "max_independent_refit_parameter_distance": 8.356437561681806e-12,
+      "independent_final_raw_G_residual": 0.40726232508911314,
+      "local_spectral_radius": 1.6372885728326128,
+      "classification": {
+        "declared_outcome": "periodic",
+        "period": 6,
+        "max_periodic_state_error": 9.953851745683361e-08,
+        "minimum_adjacent_state_gap": 0.40726230157838955,
+        "max_independent_cycle_closure": 4.2949730581829994e-09
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_4_eta_0.05",
+      "updates": 191,
+      "recurrence_error": 1.0477589781101079e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        4,
+        5,
+        95,
+        191
+      ],
+      "max_independent_refit_parameter_distance": 3.544422173243259e-12,
+      "independent_final_raw_G_residual": 5.77251768558678e-07,
+      "local_spectral_radius": 0.95,
+      "classification": {
+        "declared_outcome": "fixed",
+        "fixed_point_checks_passed": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_4_eta_0.1",
+      "updates": 1500,
+      "recurrence_error": 1.1527756336890508e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        4,
+        5,
+        750,
+        1500
+      ],
+      "max_independent_refit_parameter_distance": 4.807248044375393e-12,
+      "independent_final_raw_G_residual": 0.09224769676965158,
+      "local_spectral_radius": 1.0176618104835575,
+      "classification": {
+        "declared_outcome": "budget",
+        "budget_not_called_divergence": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_4_eta_0.2",
+      "updates": 1500,
+      "recurrence_error": 1.5207302739255687e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        4,
+        5,
+        750,
+        1500
+      ],
+      "max_independent_refit_parameter_distance": 6.124880440506405e-13,
+      "independent_final_raw_G_residual": 0.400208002277299,
+      "local_spectral_radius": 1.1215568511214535,
+      "classification": {
+        "declared_outcome": "budget",
+        "budget_not_called_divergence": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_4_eta_0.3",
+      "updates": 1500,
+      "recurrence_error": 1.7109685898544713e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        4,
+        5,
+        750,
+        1500
+      ],
+      "max_independent_refit_parameter_distance": 6.124880440506405e-13,
+      "independent_final_raw_G_residual": 0.18835809898380096,
+      "local_spectral_radius": 1.1830163745748443,
+      "classification": {
+        "declared_outcome": "budget",
+        "budget_not_called_divergence": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_4_eta_0.4",
+      "updates": 1500,
+      "recurrence_error": 1.5011373243549433e-16,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        4,
+        5,
+        750,
+        1500
+      ],
+      "max_independent_refit_parameter_distance": 6.124880440506405e-13,
+      "independent_final_raw_G_residual": 0.3953853251900789,
+      "local_spectral_radius": 1.2256575429746495,
+      "classification": {
+        "declared_outcome": "budget",
+        "budget_not_called_divergence": true
+      },
+      "original_eta_point2_trajectory_distance": null
+    },
+    {
+      "case": "delay_4_eta_1",
+      "updates": 300,
+      "recurrence_error": 2.7755575615628914e-17,
+      "augmented_state_error": 0.0,
+      "independent_refit_states": [
+        0,
+        4,
+        5,
+        150,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        300
+      ],
+      "max_independent_refit_parameter_distance": 1.4933756162438192e-12,
+      "independent_final_raw_G_residual": 0.40726232377317706,
+      "local_spectral_radius": 1.3442348126290713,
+      "classification": {
+        "declared_outcome": "periodic",
+        "period": 10,
+        "max_periodic_state_error": 9.505204700400994e-08,
+        "minimum_adjacent_state_gap": 0.4072623117214264,
+        "max_independent_cycle_closure": 3.0695627284713577e-09
+      },
+      "original_eta_point2_trajectory_distance": null
+    }
+  ],
+  "elapsed_seconds": 3.854994058609009,
+  "limits": [
+    "Audits all saved deployment steps algebraically; independently refits selected states and every final endpoint, not every intermediate G fit.",
+    "Does not establish a unique PS, global convergence theorem, or real-world delay estimates.",
+    "Main small-perturbation probes are not independently retrained in this audit."
+  ]
+}

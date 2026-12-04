@@ -1,0 +1,7 @@
+{
+  "conditions": 24,
+  "independent_primary_replays": 8,
+  "max_gradient": 9.887519676708006e-12,
+  "assignments_frozen_across_lambda": true,
+  "labels_matched": true
+}

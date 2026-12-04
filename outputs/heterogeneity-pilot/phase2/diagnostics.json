@@ -1,0 +1,10 @@
+{
+  "n_trajectories": 396,
+  "fixed": 293,
+  "near_two_cycle": 54,
+  "unresolved_at_budget": 49,
+  "fixed_with_rho_over_one": 0,
+  "two_cycle_with_rho_under_one": 0,
+  "max_leading_imaginary_part": 0.0,
+  "max_root_residual": 0.0
+}

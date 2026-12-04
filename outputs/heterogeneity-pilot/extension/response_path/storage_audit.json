@@ -1,0 +1,32 @@
+{
+  "all_stored_trajectories_verified": true,
+  "conditions": [
+    {
+      "alpha": 0.25,
+      "state_shape": [
+        42,
+        11
+      ],
+      "max_saved_one_step_distance_error": 2.7755575615628914e-17,
+      "max_saved_two_step_distance_error": 1.734723475976807e-18
+    },
+    {
+      "alpha": 0.5,
+      "state_shape": [
+        27,
+        11
+      ],
+      "max_saved_one_step_distance_error": 0.0,
+      "max_saved_two_step_distance_error": 0.0
+    },
+    {
+      "alpha": 0.75,
+      "state_shape": [
+        41,
+        11
+      ],
+      "max_saved_one_step_distance_error": 4.336808689942018e-19,
+      "max_saved_two_step_distance_error": 6.938893903907228e-18
+    }
+  ]
+}

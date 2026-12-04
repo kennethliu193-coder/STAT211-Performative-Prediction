@@ -1,0 +1,77 @@
+{
+  "paper-setting": {
+    "rows": 7272,
+    "conditions": 72,
+    "max_inner_gradient": 1.5000752198724137e-08
+  },
+  "code-setting": {
+    "rows": 7272,
+    "conditions": 72,
+    "max_inner_gradient": 9.119862905376634e-08
+  },
+  "phase2": {
+    "conditions": 396,
+    "counts": {
+      "fixed": 293,
+      "two_cycle": 54,
+      "budget": 49
+    },
+    "aux_upper_eigenvalue_below_one_count": 10,
+    "aux_bad_cases": [
+      [
+        "0",
+        "0.5"
+      ],
+      [
+        "1",
+        "0.25"
+      ],
+      [
+        "3",
+        "0.5"
+      ],
+      [
+        "4",
+        "0.5"
+      ],
+      [
+        "4",
+        "0.25"
+      ],
+      [
+        "5",
+        "0.25"
+      ],
+      [
+        "6",
+        "0.25"
+      ],
+      [
+        "10",
+        "0.25"
+      ],
+      [
+        "11",
+        "0.5"
+      ],
+      [
+        "11",
+        "0.25"
+      ]
+    ],
+    "representative_groups_checked": 9,
+    "at_epsilon_30": {
+      "1.0": {
+        "fixed": 12
+      },
+      "0.5": {
+        "fixed": 12
+      },
+      "0.25": {
+        "two_cycle": 9,
+        "fixed": 3
+      }
+    }
+  },
+  "data_sha256": "1bd46da486a5708c58c7b01a034fae2a13b327f6f7b62ea7ba4fe3b5824b24ac"
+}

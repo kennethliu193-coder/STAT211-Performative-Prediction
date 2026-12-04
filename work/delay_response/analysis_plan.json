@@ -1,0 +1,50 @@
+{
+  "question": "Does partial parameter deployment remain stable when the population responds to an older scoring rule, and can a smaller update share restore stability?",
+  "status": "Fixed before the first new trajectory run; exploratory project extension, not an external preregistration.",
+  "model": "theta[t+1] = (1-eta)*theta[t] + eta*G(theta[t-delay]); G is the unchanged original empirical refit map.",
+  "model_interpretation": "Everyone in the original response list acts on the same rule from delay bank-update intervals earlier. This is a pure fixed-lag simulator, not an estimated real-bank delay model.",
+  "delays": [0, 1, 2, 4],
+  "update_shares": [0.05, 0.1, 0.2, 0.3, 0.4, 1.0],
+  "main_initialization": "Same no-feedback ridge-logistic baseline as the original third experiment; all nonpositive-time deployed parameters equal this baseline.",
+  "max_updates": 1500,
+  "fixed_point_tolerance": 0.000001,
+  "fixed_tail_length": 10,
+  "minimum_updates": 26,
+  "period_candidates": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+  "period_tolerance": 0.0000001,
+  "period_window": "At least max(30, 5*period) consecutive augmented-state comparisons.",
+  "minimum_periodic_adjacent_state_gap": 0.0001,
+  "inner_gradient_tolerance": 0.000000001,
+  "fixed_point_definition": "Last ten unscaled ||G(theta)-theta|| residuals <1e-6, latest delay+1 history states within1e-6 of current theta, and endpoint G residual independently checked. Small eta-scaled steps alone do not count.",
+  "budget_definition": "Budget means unresolved at 1500 updates, not mathematical divergence.",
+  "fixed_population": {
+    "data": "Give Me Some Credit cs-training.csv",
+    "raw_sha256": "1bd46da486a5708c58c7b01a034fae2a13b327f6f7b62ea7ba4fe3b5824b24ac",
+    "n": 18357,
+    "parameters_including_intercept": 11,
+    "assignment": "low_risk_within_label",
+    "responders": 4589,
+    "positive_responders": 2089,
+    "mean_response_strength": 5.0,
+    "response_coordinates": [0, 5, 7],
+    "regularization": "lambda=1000/n, all coefficients including intercept",
+    "labels": "Fixed historical labels, no label feedback.",
+    "response_rule": "Original features minus epsilon_i times the selected coordinates of the lagged scoring parameters; no cumulative feature subtraction."
+  },
+  "local_probe": {
+    "conditions": "Same24 delay/update-share pairs, separately from main baseline trajectories.",
+    "initialization": "Dominant eigenmode of the full augmented local Jacobian at the existing PS root; real or imaginary part normalized to maximum state-block norm1e-5.",
+    "max_updates": 120,
+    "maximum_state_block_amplitude": 0.0001,
+    "comparison": "Compare actual small-perturbation recurrence with the same-initial-state linear recurrence; do not infer the global basin from a local spectrum."
+  },
+  "checks": [
+    "Original source hashes, population, coefficients, feature indices and lambda unchanged.",
+    "d=0,eta=.2 trajectory agrees with saved original third experiment.",
+    "Every deployment step equals its specified cached lagged-G update.",
+    "Every inner fit gradient meets tolerance; model norms satisfy sqrt(2log(2)/lambda).",
+    "Polynomial roots and full augmented-Jacobian eigenvalues agree.",
+    "Independent response construction and cold-start Newton checks of endpoints and selected trajectory states.",
+    "Every planned condition, including unresolved outcomes, is reported."
+  ]
+}

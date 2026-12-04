@@ -1,0 +1,31 @@
+{
+  "scope": "Static figures of the 24 completed observed trajectories, with separately labeled local theory.",
+  "input_sha256": {
+    "outputs/delay-response-experiment/summary.json": "026c9bccc318d4b22b408a8a3e47d38138621a30a8d09e7587c239887a72e1f6",
+    "outputs/delay-response-experiment/summary.csv": "3a9ec16d05da5c8a37b2f87ed177f6702036ca7bb313824997f901b2356a77db",
+    "outputs/delay-response-experiment/trajectories.csv": "1a1401d5bac7c2c3f061fc28fcbfc83fb586322442d9c57c21654bee7fb707db",
+    "work/delay_response/theory_audit.json": "b1e593f99b367b7a66c358918afab12ba583bd6e06c655183e5ccf60b2408a4a"
+  },
+  "figures": [
+    {
+      "path": "outputs/delay-response-experiment/figures/stability_grid.png",
+      "bytes": 320048,
+      "sha256": "3b339e0e5ff4640b1c6dcf0b58817d0bd3f1d0a7f7f8ecf8d5a45fe530ffa1e4"
+    },
+    {
+      "path": "outputs/delay-response-experiment/figures/stability_grid.svg",
+      "bytes": 33491,
+      "sha256": "922f8a37e0e0e4507dedf22d35ea8303f5c5fcfb969fa6fc1438d09b25623a4a"
+    },
+    {
+      "path": "outputs/delay-response-experiment/figures/key_trajectories.png",
+      "bytes": 283580,
+      "sha256": "28a00fc35c2eb8f48821b24496cca9a7f661ba47f43df324556c2503df34f5d5"
+    },
+    {
+      "path": "outputs/delay-response-experiment/figures/key_trajectories.svg",
+      "bytes": 199152,
+      "sha256": "5f206fdf4c0aa38e1b317633a166e7dbf016725f8acc3df41ac93405bafc4dc9"
+    }
+  ]
+}

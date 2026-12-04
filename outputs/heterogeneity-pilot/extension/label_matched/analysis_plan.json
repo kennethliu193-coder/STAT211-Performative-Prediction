@@ -1,0 +1,36 @@
+{
+  "question": "Can reassignment affect RRM stability at fixed full coefficient histogram AND fixed joint distribution of coefficient and label?",
+  "population_n": 18357,
+  "responders": 4589,
+  "responders_positive": 2089,
+  "responders_negative": 2500,
+  "means": [
+    0.0,
+    1.0,
+    2.0,
+    5.0,
+    10.0,
+    20.0,
+    30.0
+  ],
+  "assignments": [
+    "high_risk_within_label",
+    "low_risk_within_label",
+    "stratified_random_0",
+    "stratified_random_1",
+    "stratified_random_2",
+    "stratified_random_3",
+    "stratified_random_4",
+    "stratified_random_5",
+    "stratified_random_6",
+    "stratified_random_7",
+    "stratified_random_8",
+    "stratified_random_9",
+    "stratified_random_10",
+    "stratified_random_11"
+  ],
+  "max_updates": 300,
+  "lambda": 0.054475132102195345,
+  "pre_run_scope": "Full planned grid reported; selection uses baseline score within true label. Oracle matching, not deployable intervention.",
+  "note": "Motivated by exploratory old-seed associations; this analysis is exploratory, not an external preregistration."
+}

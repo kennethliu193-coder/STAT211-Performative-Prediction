@@ -1,0 +1,28 @@
+{
+  "analysis_plan_sha256": "d9ec9ab9531e0a9024d3a6f4a9a1e07c51c785cf500b04934a9ed1b2c39f12e1",
+  "source_sha256": {
+    "work/delay_response/analysis_plan.json": "d9ec9ab9531e0a9024d3a6f4a9a1e07c51c785cf500b04934a9ed1b2c39f12e1",
+    "work/delay_response/run_experiment.py": "d7f626a1ee9c29023fa1ab6a0a439054f079ab62ea3f373d5f9ce3900c964043",
+    "outputs/heterogeneity-pilot/extension/alignment_core.py": "09b54be4c632597fd346aa9cc2eaac84d2fe3e1d55442188dcad39b78980b2c4",
+    "outputs/heterogeneity-pilot/extension/run_label_matched.py": "976617eab00467c6c1e0f30a710990f6bd3b776b0c7d088c63249dd6da1a58b9",
+    "outputs/heterogeneity-pilot/extension/label_matched/summary.csv": "51da5bb9de6f5c600f3615ddd42a0d91fd4027a2a105e2242ea4f05da818268f",
+    "outputs/heterogeneity-pilot/extension/label_matched/endpoint_low_risk_within_label_5.npz": "ef9889e390a3f927d3d4c63f1ee4bd021a09078becadba04851e30cceb994d95",
+    "outputs/heterogeneity-pilot/extension/label_matched/endpoint_high_risk_within_label_0.npz": "b7fba0913e5b7d4eaefdfda76e44c226ffa27c10d5099f8c4d0e481a88f5ae9c",
+    "work/heterogeneity/cs-training.csv": "1bd46da486a5708c58c7b01a034fae2a13b327f6f7b62ea7ba4fe3b5824b24ac",
+    "work/mechanism_check/followup/endpoint_partial_deployment_0.2.npz": "f1482a565dbc6ed5a6dbde6900696e4c064c16f83322727b59e41276034874d3"
+  },
+  "n": 18357,
+  "dimension": 11,
+  "lambda": 0.054475132102195345,
+  "baseline_gradient": 5.53595580835009e-13,
+  "responders": 4589,
+  "joint_counts": [
+    2089,
+    2500,
+    6268,
+    7500
+  ],
+  "histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+  "full_G_fixed_root_residual": 3.4162755974800128e-12,
+  "theta_and_refit_norm_upper_bound": 5.044621451316028
+}

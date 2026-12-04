@@ -1,0 +1,7 @@
+{
+  "n": 18357,
+  "conditions": 60,
+  "max_inner_gradient": 9.919534811608788e-13,
+  "every_mu_has_identical_full_coefficient_histogram": true,
+  "elapsed_seconds": 96.1599371433258
+}

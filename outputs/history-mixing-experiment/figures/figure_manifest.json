@@ -1,0 +1,40 @@
+{
+  "inputs_sha256": {
+    "outputs/history-mixing-experiment/summary.json": "aba70ade3832bfa9f8d7c0c595e581be2eba4d419791d5aaec452cae2b0a7413",
+    "outputs/history-mixing-experiment/summary.csv": "048082d0cea65c99cdb55e79e7ccc15482c891b9f81d469d078cc430f22b14a9",
+    "outputs/history-mixing-experiment/trajectories.csv": "71a55019d4a134943669f9c14779518397aec014af290c0c06e2e2a233a9fb3d",
+    "outputs/history-mixing-experiment/analysis_plan.json": "c38df9cb3da3984ffe7474ec18a2b265882f4d5de22a76d24cd6b8f6207161bd"
+  },
+  "completed_conditions": 16,
+  "observed_outcomes": {
+    "fixed": 8,
+    "periodic": 6,
+    "budget": 2
+  },
+  "curve_x_coordinate": "trace update-1 for pre-update residual, plus truly evaluated terminal theta at updates=T",
+  "stopped_curves_extended": false,
+  "cost_includes_only_fixed_outcomes": true,
+  "cost_metric": "training_row_passes_divided_by_n; diagnostic fits excluded; not FLOPs",
+  "files": [
+    {
+      "path": "outputs/history-mixing-experiment/figures/residual_comparison.png",
+      "bytes": 344547,
+      "sha256": "e3128b9327855a69e8968a49a88b7bd2f7926b9b527b7e0443fb097a2d685c7e"
+    },
+    {
+      "path": "outputs/history-mixing-experiment/figures/residual_comparison.svg",
+      "bytes": 137699,
+      "sha256": "ca4bbeb6e9ba8e1f58c718e359f041496f7c9ff6a4d2f06ac890906c2a3f6763"
+    },
+    {
+      "path": "outputs/history-mixing-experiment/figures/stability_and_cost.png",
+      "bytes": 329385,
+      "sha256": "6efdfc364c31dc7a06ee58377389a528e19a08ccc24c51100c97e691126f03f3"
+    },
+    {
+      "path": "outputs/history-mixing-experiment/figures/stability_and_cost.svg",
+      "bytes": 32517,
+      "sha256": "e586c37ddf6391c517414691926bba6f4e62ddcec27b464ab547aa99f6f841ec"
+    }
+  ]
+}

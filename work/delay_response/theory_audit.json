@@ -1,0 +1,262 @@
+{
+  "scope": "Independent local linear audit at the previously saved PS point. No nonlinear delayed training run or population resampling.",
+  "source": "work/mechanism_check/local_channels.json",
+  "source_sha256": "c83b6c56c86927d1e11a6fd03e3857a108fc84f76aeb325c782d883b0c3d98fd",
+  "model": "theta[t+1]=(1-eta)*theta[t]+eta*G(theta[t-delay])",
+  "augmented_state_order": "[theta[t],theta[t-1],...,theta[t-delay]]",
+  "characteristic_polynomial_per_DG_eigenvalue": "z^(delay+1)-(1-eta)*z^delay-eta*lambda",
+  "fixed_point_identity": "For every eta>0 and integer delay>=0, equilibria of the augmented state are exactly constant histories of G(theta)=theta.",
+  "DG_eigenvalues": [
+    {
+      "real": -0.0,
+      "imag": 0.0
+    },
+    {
+      "real": -0.0,
+      "imag": 0.0
+    },
+    {
+      "real": -0.0,
+      "imag": 0.0
+    },
+    {
+      "real": -0.0,
+      "imag": 0.0
+    },
+    {
+      "real": -0.0,
+      "imag": 0.0
+    },
+    {
+      "real": -0.0,
+      "imag": 0.0
+    },
+    {
+      "real": -0.0,
+      "imag": 0.0
+    },
+    {
+      "real": -0.0,
+      "imag": 0.0
+    },
+    {
+      "real": -1.2813670411252258,
+      "imag": 0.0
+    },
+    {
+      "real": -2.699860800317395,
+      "imag": 0.0
+    },
+    {
+      "real": -4.389102187577251,
+      "imag": 0.0
+    }
+  ],
+  "checks": [
+    {
+      "delay": 0,
+      "eta": 0.05,
+      "spectral_radius": 0.95,
+      "polynomial_block_eigenvalue_max_matching_error": 4.440892098500626e-16,
+      "locally_stable": true
+    },
+    {
+      "delay": 0,
+      "eta": 0.1,
+      "spectral_radius": 0.9,
+      "polynomial_block_eigenvalue_max_matching_error": 4.440892098500626e-16,
+      "locally_stable": true
+    },
+    {
+      "delay": 0,
+      "eta": 0.2,
+      "spectral_radius": 0.8,
+      "polynomial_block_eigenvalue_max_matching_error": 3.3306690738754696e-16,
+      "locally_stable": true
+    },
+    {
+      "delay": 0,
+      "eta": 0.3,
+      "spectral_radius": 0.7,
+      "polynomial_block_eigenvalue_max_matching_error": 3.3306690738754696e-16,
+      "locally_stable": true
+    },
+    {
+      "delay": 0,
+      "eta": 0.4,
+      "spectral_radius": 1.1556408750309017,
+      "polynomial_block_eigenvalue_max_matching_error": 1.1102230246251565e-15,
+      "locally_stable": false
+    },
+    {
+      "delay": 0,
+      "eta": 1.0,
+      "spectral_radius": 4.389102187577251,
+      "polynomial_block_eigenvalue_max_matching_error": 0.0,
+      "locally_stable": false
+    },
+    {
+      "delay": 1,
+      "eta": 0.05,
+      "spectral_radius": 0.95,
+      "polynomial_block_eigenvalue_max_matching_error": 1.2212453270876722e-15,
+      "locally_stable": true
+    },
+    {
+      "delay": 1,
+      "eta": 0.1,
+      "spectral_radius": 0.9,
+      "polynomial_block_eigenvalue_max_matching_error": 9.992007221626409e-16,
+      "locally_stable": true
+    },
+    {
+      "delay": 1,
+      "eta": 0.2,
+      "spectral_radius": 0.9369207210407136,
+      "polynomial_block_eigenvalue_max_matching_error": 7.711855592701269e-16,
+      "locally_stable": true
+    },
+    {
+      "delay": 1,
+      "eta": 0.3,
+      "spectral_radius": 1.147488847995123,
+      "polynomial_block_eigenvalue_max_matching_error": 5.551115123125783e-16,
+      "locally_stable": false
+    },
+    {
+      "delay": 1,
+      "eta": 0.4,
+      "spectral_radius": 1.3250059905641565,
+      "polynomial_block_eigenvalue_max_matching_error": 7.791361360319881e-16,
+      "locally_stable": false
+    },
+    {
+      "delay": 1,
+      "eta": 1.0,
+      "spectral_radius": 2.095018421775153,
+      "polynomial_block_eigenvalue_max_matching_error": 1.3322676295501878e-15,
+      "locally_stable": false
+    },
+    {
+      "delay": 2,
+      "eta": 0.05,
+      "spectral_radius": 0.95,
+      "polynomial_block_eigenvalue_max_matching_error": 2.7336071744532854e-15,
+      "locally_stable": true
+    },
+    {
+      "delay": 2,
+      "eta": 0.1,
+      "spectral_radius": 0.9,
+      "polynomial_block_eigenvalue_max_matching_error": 2.0816681711721685e-15,
+      "locally_stable": true
+    },
+    {
+      "delay": 2,
+      "eta": 0.2,
+      "spectral_radius": 1.0803840608114117,
+      "polynomial_block_eigenvalue_max_matching_error": 1.2658490090568385e-15,
+      "locally_stable": false
+    },
+    {
+      "delay": 2,
+      "eta": 0.3,
+      "spectral_radius": 1.2058210150554056,
+      "polynomial_block_eigenvalue_max_matching_error": 1.1102230246251565e-15,
+      "locally_stable": false
+    },
+    {
+      "delay": 2,
+      "eta": 0.4,
+      "spectral_radius": 1.301819312650963,
+      "polynomial_block_eigenvalue_max_matching_error": 2.445012586343469e-15,
+      "locally_stable": false
+    },
+    {
+      "delay": 2,
+      "eta": 1.0,
+      "spectral_radius": 1.637288572832613,
+      "polynomial_block_eigenvalue_max_matching_error": 1.3322676295501878e-15,
+      "locally_stable": false
+    },
+    {
+      "delay": 4,
+      "eta": 0.05,
+      "spectral_radius": 0.95,
+      "polynomial_block_eigenvalue_max_matching_error": 7.519613084692595e-15,
+      "locally_stable": true
+    },
+    {
+      "delay": 4,
+      "eta": 0.1,
+      "spectral_radius": 1.0176618104835566,
+      "polynomial_block_eigenvalue_max_matching_error": 2.7217452008024307e-15,
+      "locally_stable": false
+    },
+    {
+      "delay": 4,
+      "eta": 0.2,
+      "spectral_radius": 1.1215568511214538,
+      "polynomial_block_eigenvalue_max_matching_error": 2.7217452008024307e-15,
+      "locally_stable": false
+    },
+    {
+      "delay": 4,
+      "eta": 0.3,
+      "spectral_radius": 1.1830163745748432,
+      "polynomial_block_eigenvalue_max_matching_error": 2.933174772761872e-15,
+      "locally_stable": false
+    },
+    {
+      "delay": 4,
+      "eta": 0.4,
+      "spectral_radius": 1.2256575429746484,
+      "polynomial_block_eigenvalue_max_matching_error": 3.2652638748082423e-15,
+      "locally_stable": false
+    },
+    {
+      "delay": 4,
+      "eta": 1.0,
+      "spectral_radius": 1.344234812629071,
+      "polynomial_block_eigenvalue_max_matching_error": 3.4273359795629357e-15,
+      "locally_stable": false
+    }
+  ],
+  "boundaries": [
+    {
+      "delay": 0,
+      "first_eta_boundary": 0.3711193312701181,
+      "radius_at_boundary": 0.9999999999999999,
+      "radius_at_0.99_boundary": 0.9799999999999999,
+      "radius_at_1.01_boundary": 1.02
+    },
+    {
+      "delay": 1,
+      "first_eta_boundary": 0.22783702845432985,
+      "radius_at_boundary": 0.9999999999999998,
+      "radius_at_0.99_boundary": 0.9949874371066196,
+      "radius_at_1.01_boundary": 1.0049875621120887
+    },
+    {
+      "delay": 2,
+      "first_eta_boundary": 0.15078351992484673,
+      "radius_at_boundary": 1.0,
+      "radius_at_0.99_boundary": 0.9972453080043123,
+      "radius_at_1.01_boundary": 1.0027343638834718
+    },
+    {
+      "delay": 4,
+      "first_eta_boundary": 0.08856700652294558,
+      "radius_at_boundary": 1.0000000000000033,
+      "radius_at_0.99_boundary": 0.9985475275292828,
+      "radius_at_1.01_boundary": 1.0014394974351042
+    }
+  ],
+  "cautions": [
+    "The boundary is local to this saved root; it does not assert uniqueness or convergence from the baseline.",
+    "The delay changes the feedback timing assumption and is not measured from the credit dataset.",
+    "Constant prehistory plus a DG eigenvector generally excites several delayed temporal modes; single-step contraction is not required for local asymptotic stability.",
+    "Near-root nonlinear probes should be compared with the same-history linear recurrence and full augmented-state norm; small steps alone do not establish PS.",
+    "This is classical delayed fixed-point linearization, not a new optimization algorithm."
+  ]
+}

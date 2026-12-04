@@ -1,0 +1,66 @@
+[
+  {
+    "name": "credit-simulator.ipynb",
+    "path": "experiments/icml2020/credit-simulator.ipynb",
+    "sha": "5c5bf9b419f271a73e3358fced2a57202a755316",
+    "size": 406853,
+    "url": "https://api.github.com/repos/jcperdomo/performative-prediction/contents/experiments/icml2020/credit-simulator.ipynb?ref=main",
+    "html_url": "https://github.com/jcperdomo/performative-prediction/blob/main/experiments/icml2020/credit-simulator.ipynb",
+    "git_url": "https://api.github.com/repos/jcperdomo/performative-prediction/git/blobs/5c5bf9b419f271a73e3358fced2a57202a755316",
+    "download_url": "https://raw.githubusercontent.com/jcperdomo/performative-prediction/main/experiments/icml2020/credit-simulator.ipynb",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jcperdomo/performative-prediction/contents/experiments/icml2020/credit-simulator.ipynb?ref=main",
+      "git": "https://api.github.com/repos/jcperdomo/performative-prediction/git/blobs/5c5bf9b419f271a73e3358fced2a57202a755316",
+      "html": "https://github.com/jcperdomo/performative-prediction/blob/main/experiments/icml2020/credit-simulator.ipynb"
+    }
+  },
+  {
+    "name": "data_prep.py",
+    "path": "experiments/icml2020/data_prep.py",
+    "sha": "eb48b07591cc67e272b203ba5bddcf10775101d9",
+    "size": 1249,
+    "url": "https://api.github.com/repos/jcperdomo/performative-prediction/contents/experiments/icml2020/data_prep.py?ref=main",
+    "html_url": "https://github.com/jcperdomo/performative-prediction/blob/main/experiments/icml2020/data_prep.py",
+    "git_url": "https://api.github.com/repos/jcperdomo/performative-prediction/git/blobs/eb48b07591cc67e272b203ba5bddcf10775101d9",
+    "download_url": "https://raw.githubusercontent.com/jcperdomo/performative-prediction/main/experiments/icml2020/data_prep.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jcperdomo/performative-prediction/contents/experiments/icml2020/data_prep.py?ref=main",
+      "git": "https://api.github.com/repos/jcperdomo/performative-prediction/git/blobs/eb48b07591cc67e272b203ba5bddcf10775101d9",
+      "html": "https://github.com/jcperdomo/performative-prediction/blob/main/experiments/icml2020/data_prep.py"
+    }
+  },
+  {
+    "name": "optimization.py",
+    "path": "experiments/icml2020/optimization.py",
+    "sha": "ffe3c8af5ed0e8eb0c83415bf54c3b8de875fd5a",
+    "size": 4178,
+    "url": "https://api.github.com/repos/jcperdomo/performative-prediction/contents/experiments/icml2020/optimization.py?ref=main",
+    "html_url": "https://github.com/jcperdomo/performative-prediction/blob/main/experiments/icml2020/optimization.py",
+    "git_url": "https://api.github.com/repos/jcperdomo/performative-prediction/git/blobs/ffe3c8af5ed0e8eb0c83415bf54c3b8de875fd5a",
+    "download_url": "https://raw.githubusercontent.com/jcperdomo/performative-prediction/main/experiments/icml2020/optimization.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jcperdomo/performative-prediction/contents/experiments/icml2020/optimization.py?ref=main",
+      "git": "https://api.github.com/repos/jcperdomo/performative-prediction/git/blobs/ffe3c8af5ed0e8eb0c83415bf54c3b8de875fd5a",
+      "html": "https://github.com/jcperdomo/performative-prediction/blob/main/experiments/icml2020/optimization.py"
+    }
+  },
+  {
+    "name": "strategic.py",
+    "path": "experiments/icml2020/strategic.py",
+    "sha": "3ec418567f4f257c1e72717784fc82380fbd6a05",
+    "size": 1022,
+    "url": "https://api.github.com/repos/jcperdomo/performative-prediction/contents/experiments/icml2020/strategic.py?ref=main",
+    "html_url": "https://github.com/jcperdomo/performative-prediction/blob/main/experiments/icml2020/strategic.py",
+    "git_url": "https://api.github.com/repos/jcperdomo/performative-prediction/git/blobs/3ec418567f4f257c1e72717784fc82380fbd6a05",
+    "download_url": "https://raw.githubusercontent.com/jcperdomo/performative-prediction/main/experiments/icml2020/strategic.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jcperdomo/performative-prediction/contents/experiments/icml2020/strategic.py?ref=main",
+      "git": "https://api.github.com/repos/jcperdomo/performative-prediction/git/blobs/3ec418567f4f257c1e72717784fc82380fbd6a05",
+      "html": "https://github.com/jcperdomo/performative-prediction/blob/main/experiments/icml2020/strategic.py"
+    }
+  }
+]

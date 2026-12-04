@@ -1,0 +1,16 @@
+{
+  "conditions": 396,
+  "old_counts": {
+    "fixed": 293,
+    "two_cycle": 54,
+    "budget": 49
+  },
+  "audited_counts": {
+    "fixed": 293,
+    "two_cycle": 54,
+    "budget": 49
+  },
+  "classification_changes": 0,
+  "new_inner_solves": 27531,
+  "max_gradient_additional": 9.995075513774543e-13
+}

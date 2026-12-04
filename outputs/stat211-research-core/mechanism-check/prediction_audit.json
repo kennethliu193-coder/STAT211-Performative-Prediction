@@ -1,0 +1,3224 @@
+{
+  "created_utc": "2026-11-29T08:06:01.093989+00:00",
+  "purpose": "Describe prediction differences between already saved neighboring model states; no new RRM experiment.",
+  "additional_RRM_conditions": 0,
+  "additional_fits": 0,
+  "population_n": 18357,
+  "parameter_dimension": 11,
+  "historical_label_counts": {
+    "1": 8357,
+    "0": 10000
+  },
+  "feature_columns": [
+    "RevolvingUtilizationOfUnsecuredLines",
+    "age",
+    "NumberOfTime30-59DaysPastDueNotWorse",
+    "DebtRatio",
+    "MonthlyIncome",
+    "NumberOfOpenCreditLinesAndLoans",
+    "NumberOfTimes90DaysLate",
+    "NumberRealEstateLoansOrLines",
+    "NumberOfTime60-89DaysPastDueNotWorse",
+    "NumberOfDependents"
+  ],
+  "strategic_feature_indices": [
+    0,
+    5,
+    7
+  ],
+  "strategic_feature_names": [
+    "RevolvingUtilizationOfUnsecuredLines",
+    "NumberOfOpenCreditLinesAndLoans",
+    "NumberRealEstateLoansOrLines"
+  ],
+  "shared_conditions": {
+    "mean_response": 5,
+    "lambda": 0.054475132102195345,
+    "responders": 4589,
+    "positive_responders": 2089,
+    "negative_responders": 2500,
+    "joint_counts": "(2089, 2500, 6268, 7500)",
+    "histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef"
+  },
+  "metric_definitions": {
+    "probability": "sigmoid of the fitted linear score; model-predicted probability, not measured true risk.",
+    "fixed_original_features": "Compare sigmoid(X @ theta_prev) and sigmoid(X @ theta) on the identical original feature rows. Isolates changes in the model rule at fixed input.",
+    "each_state_induced_features": "Compare sigmoid(response(X,theta_prev,epsilon) @ theta_prev) with sigmoid(response(X,theta,epsilon) @ theta). Includes model changes and simulated input responses together.",
+    "absolute_change_cutoffs": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "cutoff_units": "Absolute predicted probability; .01 is one percentage point.",
+    "classification": "Positive iff predicted probability > .5, matching the original score>0 diagnostic. .5 is prespecified solely for a descriptive diagnostic, not an inferred banking approval rule.",
+    "label_strata": "Fixed historical outcomes Y=0/1; not demographic or protected-group strata.",
+    "quantiles": "NumPy quantile with its default linear method; computed on absolute probability differences.",
+    "phase": "Cycles have arbitrary previous/current phase. Directional changes must not be interpreted as a permanent improvement or deterioration."
+  },
+  "scope": [
+    "All metrics are in-sample descriptions on one fixed empirical credit population.",
+    "Applicant behavior is simulated; no observed causal behavior response is estimated.",
+    "Threshold classification changes are not loan rejection, profit, welfare or real-world risk changes.",
+    "Adjacent saved states for converged runs measure terminal numerical changes; cycle pairs measure their late alternating states.",
+    "No threshold scan, sample change, new training trajectory or optimizer call was used."
+  ],
+  "sources": {
+    "summary": {
+      "path": "outputs/heterogeneity-pilot/extension/label_matched/summary.csv",
+      "sha256": "51da5bb9de6f5c600f3615ddd42a0d91fd4027a2a105e2242ea4f05da818268f"
+    },
+    "trajectory": {
+      "path": "outputs/heterogeneity-pilot/extension/label_matched/trajectories.csv",
+      "sha256": "980aebbf57619ceab78e27185ab2d74bcbf62f9a32574ccbd34040aefca04455"
+    },
+    "baseline_context": {
+      "path": "work/response_path/prepared_context.npz",
+      "baseline_sha256": "e8cc68f80cf350e4206c0f9fd68e80e241e24b8f490c33f981d35e2da22121a6"
+    },
+    "population_features_sha256": "966c268fabeb848b0239d0494dcbda6df800decb01a57e06b5c6485c9d3e082a",
+    "population_labels_sha256": "a714b1467778f41fd321a05fb6bca0f188d998281df2e547a642bf71cb44f783",
+    "saved_states": [
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_high_risk_within_label_5.npz",
+        "sha256": "8899b61938a118a4c48b55d74268bb4502858c0700a32cec8672c263cf981fe4"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_low_risk_within_label_5.npz",
+        "sha256": "ef9889e390a3f927d3d4c63f1ee4bd021a09078becadba04851e30cceb994d95"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_stratified_random_0_5.npz",
+        "sha256": "6a8ae5d7983a1114eae16cf05e41cbdd822a65c2d38491d04a8db5a69669aad7"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_stratified_random_1_5.npz",
+        "sha256": "eb9ff97f2e5499a5a6edcbf546690ab5eab26586a68d04ba51ff6d6df4c48ae4"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_stratified_random_2_5.npz",
+        "sha256": "dfd3060840c9fdc13e09ecf314aa4330ec6592a5b444a933160aacd1fbdf3386"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_stratified_random_3_5.npz",
+        "sha256": "28cb8c866315de31d423f82b741d1def322b76b2aba90a8d49bd8d1bae39932d"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_stratified_random_4_5.npz",
+        "sha256": "a7374a94d26a68d627aaf6a8a2445b9c93536bccff4f6952f9d75fd5717ad3f3"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_stratified_random_5_5.npz",
+        "sha256": "e318227f7ea23b0706b64b57c28c8762d9802ee3ee5328bf5b63b68be3889301"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_stratified_random_6_5.npz",
+        "sha256": "b5b471696854ae386d49a52c2704d9978296203490d8f503d8599b693e90b6f8"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_stratified_random_7_5.npz",
+        "sha256": "ad2b23b421de5dad11b52dc139cabc5c00c7fb4fb7b67b4721df3160bb20fa15"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_stratified_random_8_5.npz",
+        "sha256": "2c2086addba76f58feefa9d88e6a79d031d631bdcf4647bdb8c3fddf159abeeb"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_stratified_random_9_5.npz",
+        "sha256": "f9d4ac2a4ed4f136bcddb6877feacfbe2a6ba3fc9c25f82c6f220921ec806958"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_stratified_random_10_5.npz",
+        "sha256": "befdc2f7e16edd5be38fccb75341d32f7f035a0d6dfeca388e8187ba72d9d93d"
+      },
+      {
+        "path": "outputs/heterogeneity-pilot/extension/label_matched/endpoint_stratified_random_11_5.npz",
+        "sha256": "3bbde5c3a3e387ef0cce00ef1f13457c7c37e78827874295114a49583d7eef1c"
+      }
+    ]
+  },
+  "all_endpoint_gaps_and_shared_condition_checks_passed": true,
+  "assignments": [
+    {
+      "assignment": "high_risk_within_label",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 49,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 6.49936633754185e-08,
+      "summary_tail_gap": 7.649279831804217e-07,
+      "summary_tail_gap2": 2.410593828965274e-07,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.5119083123070194,
+          "mean_probability_current": 0.5119083159403985,
+          "mean_signed_probability_change": 3.6333791228380963e-09,
+          "mean_absolute_probability_change": 4.983997344516196e-09,
+          "median_absolute_probability_change": 4.617006776896915e-09,
+          "p90_absolute_probability_change": 9.278939017143274e-09,
+          "p99_absolute_probability_change": 1.397146099257895e-08,
+          "max_absolute_probability_change": 8.59293936839034e-08,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 10145,
+            "current_positive_count": 10145
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5704390996654352,
+          "mean_probability_current": 0.5704391043244511,
+          "mean_signed_probability_change": 4.659016070949555e-09,
+          "mean_absolute_probability_change": 5.6268816036490965e-09,
+          "median_absolute_probability_change": 5.512478251645803e-09,
+          "p90_absolute_probability_change": 9.818660640092957e-09,
+          "p99_absolute_probability_change": 1.4837760797803427e-08,
+          "max_absolute_probability_change": 8.558181885387484e-08,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 5876,
+            "current_positive_count": 5876
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4629941333115914,
+          "mean_probability_current": 0.46299413608784573,
+          "mean_signed_probability_change": 2.7762543253013505e-09,
+          "mean_absolute_probability_change": 4.446738969158832e-09,
+          "median_absolute_probability_change": 3.912767304603548e-09,
+          "p90_absolute_probability_change": 8.659426747881228e-09,
+          "p99_absolute_probability_change": 1.305566858345042e-08,
+          "max_absolute_probability_change": 8.59293936839034e-08,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4269,
+            "current_positive_count": 4269
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.4606088563791213,
+          "mean_probability_current": 0.46060888955562584,
+          "mean_signed_probability_change": 3.3176504592852376e-08,
+          "mean_absolute_probability_change": 3.448000146504198e-08,
+          "median_absolute_probability_change": 5.12073305980465e-09,
+          "p90_absolute_probability_change": 1.2983829732471365e-07,
+          "p99_absolute_probability_change": 1.3586457503711457e-07,
+          "max_absolute_probability_change": 1.4323879399258388e-07,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 6882,
+            "current_positive_count": 6882
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5220600098242986,
+          "mean_probability_current": 0.5220600439843616,
+          "mean_signed_probability_change": 3.416006306702961e-08,
+          "mean_absolute_probability_change": 3.505029499465501e-08,
+          "median_absolute_probability_change": 6.158275001055813e-09,
+          "p90_absolute_probability_change": 1.3200509410005168e-07,
+          "p99_absolute_probability_change": 1.3683793526730883e-07,
+          "max_absolute_probability_change": 1.4323879399258388e-07,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4973,
+            "current_positive_count": 4973
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.40925412744498674,
+          "mean_probability_current": 0.40925415979953145,
+          "mean_signed_probability_change": 3.235454477598246e-08,
+          "mean_absolute_probability_change": 3.4003407162344364e-08,
+          "median_absolute_probability_change": 4.271541897971076e-09,
+          "p90_absolute_probability_change": 1.2702029745237375e-07,
+          "p99_absolute_probability_change": 1.341062494664147e-07,
+          "max_absolute_probability_change": 1.4102248879765966e-07,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 1909,
+            "current_positive_count": 1909
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "low_risk_within_label",
+      "mean_response": 5.0,
+      "outcome": "two_cycle",
+      "saved_updates": 57,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.40726232225794784,
+      "summary_tail_gap": 0.4072623458439271,
+      "summary_tail_gap2": 8.040875062835296e-08,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.43618368056468493,
+          "mean_probability_current": 0.4359695796557435,
+          "mean_signed_probability_change": -0.0002141009089415267,
+          "mean_absolute_probability_change": 0.0017245933070970572,
+          "median_absolute_probability_change": 0.0010156619324057092,
+          "p90_absolute_probability_change": 0.0015254125353267758,
+          "p99_absolute_probability_change": 0.0018803408939767872,
+          "max_absolute_probability_change": 0.9983309859854361,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 21,
+              "fraction": 0.0011439777741461023
+            },
+            "0.05": {
+              "count": 19,
+              "fraction": 0.0010350275099417117
+            },
+            "0.1": {
+              "count": 18,
+              "fraction": 0.0009805523778395162
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 63,
+            "flip_fraction": 0.003431933322438307,
+            "negative_to_positive_count": 18,
+            "positive_to_negative_count": 45,
+            "previous_positive_count": 6517,
+            "current_positive_count": 6490
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.4910928072834769,
+          "mean_probability_current": 0.49091030057888957,
+          "mean_signed_probability_change": -0.00018250670458740614,
+          "mean_absolute_probability_change": 0.001657789654832525,
+          "median_absolute_probability_change": 0.0009789136491409334,
+          "p90_absolute_probability_change": 0.0014723764764874249,
+          "p99_absolute_probability_change": 0.0018937283811621209,
+          "max_absolute_probability_change": 0.9848994430165553,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 11,
+              "fraction": 0.0013162618164413067
+            },
+            "0.05": {
+              "count": 9,
+              "fraction": 0.001076941486179251
+            },
+            "0.1": {
+              "count": 8,
+              "fraction": 0.0009572813210482231
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 28,
+            "flip_fraction": 0.0033504846236687806,
+            "negative_to_positive_count": 9,
+            "positive_to_negative_count": 19,
+            "previous_positive_count": 4198,
+            "current_positive_count": 4188
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.3902961233657905,
+          "mean_probability_current": 0.3900556191802702,
+          "mean_signed_probability_change": -0.00024050418552026525,
+          "mean_absolute_probability_change": 0.0017804211192945264,
+          "median_absolute_probability_change": 0.0010453983065224215,
+          "p90_absolute_probability_change": 0.0015713817730420522,
+          "p99_absolute_probability_change": 0.0018781874685781495,
+          "max_absolute_probability_change": 0.9983309859854361,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 10,
+              "fraction": 0.001
+            },
+            "0.05": {
+              "count": 10,
+              "fraction": 0.001
+            },
+            "0.1": {
+              "count": 10,
+              "fraction": 0.001
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 35,
+            "flip_fraction": 0.0035,
+            "negative_to_positive_count": 9,
+            "positive_to_negative_count": 26,
+            "previous_positive_count": 2319,
+            "current_positive_count": 2302
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.40064880039951334,
+          "mean_probability_current": 0.40385776742256296,
+          "mean_signed_probability_change": 0.0032089670230495827,
+          "mean_absolute_probability_change": 0.004778769998741644,
+          "median_absolute_probability_change": 0.0012844742460335068,
+          "p90_absolute_probability_change": 0.01362028043511312,
+          "p99_absolute_probability_change": 0.019080191169633158,
+          "max_absolute_probability_change": 0.9976032154921707,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 3749,
+              "fraction": 0.20422727025113036
+            },
+            "0.05": {
+              "count": 19,
+              "fraction": 0.0010350275099417117
+            },
+            "0.1": {
+              "count": 18,
+              "fraction": 0.0009805523778395162
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 62,
+            "flip_fraction": 0.0033774581903361117,
+            "negative_to_positive_count": 17,
+            "positive_to_negative_count": 45,
+            "previous_positive_count": 6517,
+            "current_positive_count": 6489
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.45041032495983474,
+          "mean_probability_current": 0.45424224722725987,
+          "mean_signed_probability_change": 0.003831922267425105,
+          "mean_absolute_probability_change": 0.0052933813104995,
+          "median_absolute_probability_change": 0.0012216983134689663,
+          "p90_absolute_probability_change": 0.01678524481241814,
+          "p99_absolute_probability_change": 0.01957607351102012,
+          "max_absolute_probability_change": 0.9848994430165553,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 1982,
+              "fraction": 0.23716644728969727
+            },
+            "0.05": {
+              "count": 9,
+              "fraction": 0.001076941486179251
+            },
+            "0.1": {
+              "count": 8,
+              "fraction": 0.0009572813210482231
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 27,
+            "flip_fraction": 0.0032308244585377527,
+            "negative_to_positive_count": 8,
+            "positive_to_negative_count": 19,
+            "previous_positive_count": 4198,
+            "current_positive_count": 4187
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.35906309432445266,
+          "mean_probability_current": 0.3617514576497777,
+          "mean_signed_probability_change": 0.0026883633253249597,
+          "mean_absolute_probability_change": 0.0043487093255056035,
+          "median_absolute_probability_change": 0.0013368352488735136,
+          "p90_absolute_probability_change": 0.012125780856863754,
+          "p99_absolute_probability_change": 0.014003107601919437,
+          "max_absolute_probability_change": 0.9976032154921707,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 1767,
+              "fraction": 0.1767
+            },
+            "0.05": {
+              "count": 10,
+              "fraction": 0.001
+            },
+            "0.1": {
+              "count": 10,
+              "fraction": 0.001
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 35,
+            "flip_fraction": 0.0035,
+            "negative_to_positive_count": 9,
+            "positive_to_negative_count": 26,
+            "previous_positive_count": 2319,
+            "current_positive_count": 2302
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "stratified_random_0",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 26,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.0,
+      "summary_tail_gap": 0.0,
+      "summary_tail_gap2": 2.230469237455144e-16,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.47080671288107073,
+          "mean_probability_current": 0.47080671288107073,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7425,
+            "current_positive_count": 7425
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5160406494679811,
+          "mean_probability_current": 0.5160406494679811,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4784,
+            "current_positive_count": 4784
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.43300471207538976,
+          "mean_probability_current": 0.43300471207538976,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2641,
+            "current_positive_count": 2641
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.4676900699490886,
+          "mean_probability_current": 0.4676900699490886,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7184,
+            "current_positive_count": 7184
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5129116625387866,
+          "mean_probability_current": 0.5129116625387866,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4677,
+            "current_positive_count": 4677
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.42989838502187805,
+          "mean_probability_current": 0.42989838502187805,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2507,
+            "current_positive_count": 2507
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "stratified_random_1",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 26,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.0,
+      "summary_tail_gap": 1.8507353314587222e-16,
+      "summary_tail_gap2": 2.5141523945038953e-16,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.4708223070124474,
+          "mean_probability_current": 0.4708223070124474,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7428,
+            "current_positive_count": 7428
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5160612916438577,
+          "mean_probability_current": 0.5160612916438577,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4787,
+            "current_positive_count": 4787
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4330160875559781,
+          "mean_probability_current": 0.4330160875559781,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2641,
+            "current_positive_count": 2641
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.46768644345541255,
+          "mean_probability_current": 0.46768644345541255,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7185,
+            "current_positive_count": 7185
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5129102277782024,
+          "mean_probability_current": 0.5129102277782024,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4680,
+            "current_positive_count": 4680
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.42989292689685715,
+          "mean_probability_current": 0.42989292689685715,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2505,
+            "current_positive_count": 2505
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "stratified_random_2",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 26,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.0,
+      "summary_tail_gap": 1.2973365852631144e-16,
+      "summary_tail_gap2": 4.1216387294025013e-16,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.47077942229378633,
+          "mean_probability_current": 0.47077942229378633,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7423,
+            "current_positive_count": 7423
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5160066119169991,
+          "mean_probability_current": 0.5160066119169991,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4785,
+            "current_positive_count": 4785
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4329830599256675,
+          "mean_probability_current": 0.4329830599256675,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2638,
+            "current_positive_count": 2638
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.46769583088735667,
+          "mean_probability_current": 0.46769583088735667,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7176,
+            "current_positive_count": 7176
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5129041604425925,
+          "mean_probability_current": 0.5129041604425925,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4662,
+            "current_positive_count": 4662
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.42991522987804626,
+          "mean_probability_current": 0.42991522987804626,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2514,
+            "current_positive_count": 2514
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "stratified_random_3",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 26,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.0,
+      "summary_tail_gap": 2.071832907160108e-16,
+      "summary_tail_gap2": 6.893207007386247e-16,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.4706476142803502,
+          "mean_probability_current": 0.4706476142803502,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7410,
+            "current_positive_count": 7410
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5158557795917962,
+          "mean_probability_current": 0.5158557795917962,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4781,
+            "current_positive_count": 4781
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4328671505295748,
+          "mean_probability_current": 0.4328671505295748,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2629,
+            "current_positive_count": 2629
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.46772185198609817,
+          "mean_probability_current": 0.46772185198609817,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7178,
+            "current_positive_count": 7178
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5129212366082553,
+          "mean_probability_current": 0.5129212366082553,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4664,
+            "current_positive_count": 4664
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4299487262573614,
+          "mean_probability_current": 0.4299487262573614,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2514,
+            "current_positive_count": 2514
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "stratified_random_4",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 26,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.0,
+      "summary_tail_gap": 3.1862766901047727e-16,
+      "summary_tail_gap2": 3.0317487791022667e-16,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.4707270059945852,
+          "mean_probability_current": 0.4707270059945852,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7415,
+            "current_positive_count": 7415
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.515948808072623,
+          "mean_probability_current": 0.515948808072623,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4779,
+            "current_positive_count": 4779
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4329351459979689,
+          "mean_probability_current": 0.4329351459979689,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2636,
+            "current_positive_count": 2636
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.46770531613347016,
+          "mean_probability_current": 0.46770531613347016,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7201,
+            "current_positive_count": 7201
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5129179744791053,
+          "mean_probability_current": 0.5129179744791053,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4680,
+            "current_positive_count": 4680
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4299210975540229,
+          "mean_probability_current": 0.4299210975540229,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2521,
+            "current_positive_count": 2521
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "stratified_random_5",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 26,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.0,
+      "summary_tail_gap": 1.3211260394454924e-16,
+      "summary_tail_gap2": 2.4893735201089736e-16,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.4707561049175855,
+          "mean_probability_current": 0.4707561049175855,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7420,
+            "current_positive_count": 7420
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.515981346323323,
+          "mean_probability_current": 0.515981346323323,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4782,
+            "current_positive_count": 4782
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4329613706748106,
+          "mean_probability_current": 0.4329613706748106,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2638,
+            "current_positive_count": 2638
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.46770081894034826,
+          "mean_probability_current": 0.46770081894034826,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7209,
+            "current_positive_count": 7209
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.512916159482569,
+          "mean_probability_current": 0.512916159482569,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4692,
+            "current_positive_count": 4692
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4299143588492143,
+          "mean_probability_current": 0.4299143588492143,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2517,
+            "current_positive_count": 2517
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "stratified_random_6",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 26,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.0,
+      "summary_tail_gap": 1.8329264247042044e-16,
+      "summary_tail_gap2": 6.149643656514767e-16,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.47065745208942816,
+          "mean_probability_current": 0.47065745208942816,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7408,
+            "current_positive_count": 7408
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5158711023392457,
+          "mean_probability_current": 0.5158711023392457,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4780,
+            "current_positive_count": 4780
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4328724045756555,
+          "mean_probability_current": 0.4328724045756555,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2628,
+            "current_positive_count": 2628
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.46772019779721574,
+          "mean_probability_current": 0.46772019779721574,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7170,
+            "current_positive_count": 7170
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5129148991904189,
+          "mean_probability_current": 0.5129148991904189,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4669,
+            "current_positive_count": 4669
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.42995098584291574,
+          "mean_probability_current": 0.42995098584291574,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2501,
+            "current_positive_count": 2501
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "stratified_random_7",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 26,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.0,
+      "summary_tail_gap": 2.292527483434055e-16,
+      "summary_tail_gap2": 2.1956419088832088e-16,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.47076636547144124,
+          "mean_probability_current": 0.47076636547144124,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7420,
+            "current_positive_count": 7420
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5159893809592432,
+          "mean_probability_current": 0.5159893809592432,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4783,
+            "current_positive_count": 4783
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4329734914282852,
+          "mean_probability_current": 0.4329734914282852,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2637,
+            "current_positive_count": 2637
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.4676983190610388,
+          "mean_probability_current": 0.4676983190610388,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7181,
+            "current_positive_count": 7181
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.512906298878868,
+          "mean_probability_current": 0.512906298878868,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4664,
+            "current_positive_count": 4664
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.42991801032727905,
+          "mean_probability_current": 0.42991801032727905,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2517,
+            "current_positive_count": 2517
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "stratified_random_8",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 26,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.0,
+      "summary_tail_gap": 7.955499356908032e-16,
+      "summary_tail_gap2": 5.209486663871021e-15,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.47099524583804636,
+          "mean_probability_current": 0.47099524583804636,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7442,
+            "current_positive_count": 7442
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5162526136499967,
+          "mean_probability_current": 0.5162526136499967,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4792,
+            "current_positive_count": 4792
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4331736635575995,
+          "mean_probability_current": 0.4331736635575995,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2650,
+            "current_positive_count": 2650
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.4676527521386748,
+          "mean_probability_current": 0.4676527521386748,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7171,
+            "current_positive_count": 7171
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5128988933278756,
+          "mean_probability_current": 0.5128988933278756,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4670,
+            "current_positive_count": 4670
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.42984055194685955,
+          "mean_probability_current": 0.42984055194685955,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2501,
+            "current_positive_count": 2501
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "stratified_random_9",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 26,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.0,
+      "summary_tail_gap": 1.4536786070159467e-16,
+      "summary_tail_gap2": 4.205845921776925e-16,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.4707461280756325,
+          "mean_probability_current": 0.4707461280756325,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7420,
+            "current_positive_count": 7420
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5159696817555477,
+          "mean_probability_current": 0.5159696817555477,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4782,
+            "current_positive_count": 4782
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4329528042653272,
+          "mean_probability_current": 0.4329528042653272,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2638,
+            "current_positive_count": 2638
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.46770183106365754,
+          "mean_probability_current": 0.46770183106365754,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7189,
+            "current_positive_count": 7189
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5129179703622643,
+          "mean_probability_current": 0.5129179703622643,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4677,
+            "current_positive_count": 4677
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.429914703451812,
+          "mean_probability_current": 0.429914703451812,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2512,
+            "current_positive_count": 2512
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "stratified_random_10",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 26,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.0,
+      "summary_tail_gap": 2.406456025263992e-16,
+      "summary_tail_gap2": 6.858023635114565e-16,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.4706455189138157,
+          "mean_probability_current": 0.4706455189138157,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7408,
+            "current_positive_count": 7408
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5158511162516777,
+          "mean_probability_current": 0.5158511162516777,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4779,
+            "current_positive_count": 4779
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.4328672012185644,
+          "mean_probability_current": 0.4328672012185644,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2629,
+            "current_positive_count": 2629
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.4677220704528136,
+          "mean_probability_current": 0.4677220704528136,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7177,
+            "current_positive_count": 7177
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5129142427075115,
+          "mean_probability_current": 0.5129142427075115,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4650,
+            "current_positive_count": 4650
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.42995497209956246,
+          "mean_probability_current": 0.42995497209956246,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2527,
+            "current_positive_count": 2527
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    },
+    {
+      "assignment": "stratified_random_11",
+      "mean_response": 5.0,
+      "outcome": "fixed",
+      "saved_updates": 26,
+      "phase_order": "theta_prev -> theta (arbitrary endpoint phase for a cycle)",
+      "saved_state_parameter_distance": 0.0,
+      "summary_tail_gap": 8.190026180932617e-17,
+      "summary_tail_gap2": 3.446832687566545e-16,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "negative_responders": 2500,
+      "coefficient_histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "fixed_original_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.47078436926249273,
+          "mean_probability_current": 0.47078436926249273,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7423,
+            "current_positive_count": 7423
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5160124249682778,
+          "mean_probability_current": 0.5160124249682778,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4782,
+            "current_positive_count": 4782
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.43298728310916806,
+          "mean_probability_current": 0.43298728310916806,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2641,
+            "current_positive_count": 2641
+          }
+        }
+      },
+      "each_state_induced_features": {
+        "overall": {
+          "count": 18357,
+          "mean_probability_previous": 0.4676949597408422,
+          "mean_probability_current": 0.4676949597408422,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 7197,
+            "current_positive_count": 7197
+          }
+        },
+        "historical_label_1": {
+          "count": 8357,
+          "mean_probability_previous": 0.5129088838854406,
+          "mean_probability_current": 0.5129088838854406,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 4682,
+            "current_positive_count": 4682
+          }
+        },
+        "historical_label_0": {
+          "count": 10000,
+          "mean_probability_previous": 0.42990968333320123,
+          "mean_probability_current": 0.42990968333320123,
+          "mean_signed_probability_change": 0.0,
+          "mean_absolute_probability_change": 0.0,
+          "median_absolute_probability_change": 0.0,
+          "p90_absolute_probability_change": 0.0,
+          "p99_absolute_probability_change": 0.0,
+          "max_absolute_probability_change": 0.0,
+          "absolute_change_cutoffs": {
+            "0.01": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.05": {
+              "count": 0,
+              "fraction": 0.0
+            },
+            "0.1": {
+              "count": 0,
+              "fraction": 0.0
+            }
+          },
+          "diagnostic_threshold_0_5": {
+            "flip_count": 0,
+            "flip_fraction": 0.0,
+            "negative_to_positive_count": 0,
+            "positive_to_negative_count": 0,
+            "previous_positive_count": 2515,
+            "current_positive_count": 2515
+          }
+        }
+      },
+      "stored_trajectory_gap_check_passed": true
+    }
+  ],
+  "random_list_descriptive_summary": {
+    "fixed_original_features": {
+      "list_count": 12,
+      "mean_absolute_change_range": [
+        0.0,
+        0.0
+      ],
+      "mean_absolute_change_median_across_lists": 0.0,
+      "max_individual_absolute_change_across_all_lists": 0.0,
+      "diagnostic_flip_fraction_range": [
+        0.0,
+        0.0
+      ],
+      "note": "Descriptive range over 12 response lists on the same dataset, not a sampling confidence interval."
+    },
+    "each_state_induced_features": {
+      "list_count": 12,
+      "mean_absolute_change_range": [
+        0.0,
+        0.0
+      ],
+      "mean_absolute_change_median_across_lists": 0.0,
+      "max_individual_absolute_change_across_all_lists": 0.0,
+      "diagnostic_flip_fraction_range": [
+        0.0,
+        0.0
+      ],
+      "note": "Descriptive range over 12 response lists on the same dataset, not a sampling confidence interval."
+    }
+  }
+}

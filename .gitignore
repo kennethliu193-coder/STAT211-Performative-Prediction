@@ -1,0 +1,7 @@
+.venv/
+**/packages/
+**/__pycache__/
+*.py[cod]
+.env
+work/heterogeneity/cs-training.csv
+reruns/

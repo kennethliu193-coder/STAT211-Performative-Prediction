@@ -1,0 +1,21 @@
+{
+  "rows_raw": 150000,
+  "complete_cases": 120269,
+  "population_n": 18357,
+  "positives": 8357,
+  "strategic_features": [
+    "RevolvingUtilizationOfUnsecuredLines",
+    "NumberOfOpenCreditLinesAndLoans",
+    "NumberRealEstateLoansOrLines"
+  ],
+  "lambda": 0.054475132102195345,
+  "gradient_max_error": 8.19432564337641e-12,
+  "upstream_response_max_error": 0.0,
+  "zero_response_retraining_gap": 0.0,
+  "baseline_loss": 0.6367605617385182,
+  "baseline_accuracy": 0.6642697608541701,
+  "data_sha256": "1bd46da486a5708c58c7b01a034fae2a13b327f6f7b62ea7ba4fe3b5824b24ac",
+  "rounds": 60,
+  "seeds": 1,
+  "max_inner_gradient": 5.554789650008638e-09
+}

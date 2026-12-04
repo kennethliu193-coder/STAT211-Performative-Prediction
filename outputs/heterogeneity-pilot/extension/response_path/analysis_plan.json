@@ -1,0 +1,161 @@
+{
+  "created_utc": "2026-11-29T05:23:04.449984+00:00",
+  "question": "Along one fixed label-matched replacement path from the known low-score responder mask to the known high-score mask, how do finite RRM diagnostics change?",
+  "status": "Prespecified supplement after observing both endpoints; not an externally registered analysis.",
+  "fixed_conditions": {
+    "population_n": 18357,
+    "responders": 4589,
+    "responders_positive": 2089,
+    "responders_negative": 2500,
+    "mean_response": 5.0,
+    "lambda": 0.054475132102195345,
+    "full_parameter_penalty_includes_intercept": true,
+    "initial_theta_sha256": "e8cc68f80cf350e4206c0f9fd68e80e241e24b8f490c33f981d35e2da22121a6",
+    "original_X_reset_each_round": true
+  },
+  "new_primary_alphas": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "reused_endpoint_alphas": [
+    0.0,
+    1.0
+  ],
+  "seed": 20261128,
+  "random_stream_order": "Y=1 then Y=0; removal permutation then addition permutation within each label",
+  "rounding": "floor(alpha * eligible_count + 0.5), separately in each true-label group",
+  "selection_rule": "Common responders stay fixed; remove low-only responders and add high-only responders in the saved fixed orders. Masks are fixed through all training rounds.",
+  "max_updates": 300,
+  "stopping_rules": {
+    "fixed": "t>=25 and max(last10 one-step distances)<1e-6",
+    "two_cycle": "t>=40 and min(last10 one-step distances)>1e-4 and max(last10 two-step distances)<1e-7",
+    "budget": "Neither diagnostic reached within 300 updates; retain as unresolved."
+  },
+  "score_definitions": {
+    "baseline_linear_score": "X @ baseline_theta",
+    "baseline_predicted_probability": "sigmoid(X @ baseline_theta)"
+  },
+  "analyses": "Report all three new conditions, one-/two-step tail residuals, responder baseline score/probability means, actual replacement fractions, and independent cold-start endpoint/orbit checks.",
+  "stopping_policy": "No additional alpha, seed, lambda or response-strength search. Report nonmonotone and unresolved outcomes without selective reruns.",
+  "scope": "One fixed empirical population and one fixed replacement path; simulated behavior; oracle true-label matching; no universal scalar stability criterion or toy-threshold transfer.",
+  "label_group_path": [
+    {
+      "label": 1,
+      "responders_per_endpoint": 2089,
+      "shared_responders": 0,
+      "removable_low_only": 2089,
+      "addable_high_only": 2089,
+      "removal_order_sha256": "95b28a313b601b3f38942046d27c1ea817782ef994f2d866ed747ee239ba7340",
+      "addition_order_sha256": "c0e3237c85225cdd8071facc611b55bb5aa905d5fa0e75fc0075fe4169e086f9"
+    },
+    {
+      "label": 0,
+      "responders_per_endpoint": 2500,
+      "shared_responders": 0,
+      "removable_low_only": 2500,
+      "addable_high_only": 2500,
+      "removal_order_sha256": "8324a03c583eb6913eef4af348ffab052bff7e6b15553e3df60474575ba0ed02",
+      "addition_order_sha256": "4f9bad0946e92d46c31dfab922cd4aa88a8a7aa9cb2edb5ce3ddeea2bc4cc88b"
+    }
+  ],
+  "prepared_conditions": [
+    {
+      "alpha": 0.25,
+      "label_group_replacements": [
+        {
+          "label": 1,
+          "replacement_count": 522,
+          "eligible": 2089,
+          "actual_group_replacement_fraction": 0.2498803255146003
+        },
+        {
+          "label": 0,
+          "replacement_count": 625,
+          "eligible": 2500,
+          "actual_group_replacement_fraction": 0.25
+        }
+      ],
+      "actual_overall_replacement_fraction": 0.24994552190019612,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "mask_sha256": "bc922cf934ee080874ab586ed24c4b44687970d9f1707e47d920a9d5772d637b",
+      "histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "coefficient_mean": 5.0,
+      "coefficient_m2": 100.0054478099804,
+      "coefficient_label_moment": 2.276095009806058,
+      "responder_baseline_linear_score_mean": -0.29636552800392085,
+      "responder_baseline_predicted_probability_mean": 0.40697970324933297,
+      "coefficient_margin_covariance": -1.4271327831338994,
+      "responder_baseline_residual": -0.048239298711878625
+    },
+    {
+      "alpha": 0.5,
+      "label_group_replacements": [
+        {
+          "label": 1,
+          "replacement_count": 1045,
+          "eligible": 2089,
+          "actual_group_replacement_fraction": 0.5002393489707995
+        },
+        {
+          "label": 0,
+          "replacement_count": 1250,
+          "eligible": 2500,
+          "actual_group_replacement_fraction": 0.5
+        }
+      ],
+      "actual_overall_replacement_fraction": 0.5001089561996077,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "mask_sha256": "facc08e2bfdca5cab1b24776580d9b25b5ca011f25d18b7b77666ecd85b9d365",
+      "histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "coefficient_mean": 4.999999999999999,
+      "coefficient_m2": 100.0054478099804,
+      "coefficient_label_moment": 2.276095009806058,
+      "responder_baseline_linear_score_mean": 0.09508395945125526,
+      "responder_baseline_predicted_probability_mean": 0.46783133442271047,
+      "coefficient_margin_covariance": 0.5301146541419814,
+      "responder_baseline_residual": 0.01261233246149894
+    },
+    {
+      "alpha": 0.75,
+      "label_group_replacements": [
+        {
+          "label": 1,
+          "replacement_count": 1567,
+          "eligible": 2089,
+          "actual_group_replacement_fraction": 0.7501196744853997
+        },
+        {
+          "label": 0,
+          "replacement_count": 1875,
+          "eligible": 2500,
+          "actual_group_replacement_fraction": 0.75
+        }
+      ],
+      "actual_overall_replacement_fraction": 0.7500544780998039,
+      "responders": 4589,
+      "positive_responders": 2089,
+      "joint_counts": "(2089, 2500, 6268, 7500)",
+      "mask_sha256": "d84e409f1d6b275be87867f36ca4fffd583a7281ea6582c82f3c1b5242b8fb92",
+      "histogram_sha256": "c3e69826dc293d7705126144a01751a09af9e1bdf670485069770f36d9d656ef",
+      "coefficient_mean": 5.0,
+      "coefficient_m2": 100.0054478099804,
+      "coefficient_label_moment": 2.276095009806058,
+      "responder_baseline_linear_score_mean": 0.4908489545594651,
+      "responder_baseline_predicted_probability_mean": 0.5284571952773691,
+      "coefficient_margin_covariance": 2.508939629683031,
+      "responder_baseline_residual": 0.07323819331615757
+    }
+  ],
+  "sources": {
+    "outputs\\heterogeneity-pilot\\extension\\alignment_core.py": "09b54be4c632597fd346aa9cc2eaac84d2fe3e1d55442188dcad39b78980b2c4",
+    "outputs\\heterogeneity-pilot\\extension\\run_label_matched.py": "976617eab00467c6c1e0f30a710990f6bd3b776b0c7d088c63249dd6da1a58b9",
+    "outputs\\heterogeneity-pilot\\extension\\validate_assignment.py": "50ba86c7c82a127d647461d3658a25f860dbca057972e89f0375f84b40895778",
+    "outputs\\heterogeneity-pilot\\run_pilot.py": "4843c813cdf0a3696ff8ff6d9bfbdb421ec1c06600da41678b66fa8b2382c7a2"
+  },
+  "data_sha256": "1bd46da486a5708c58c7b01a034fae2a13b327f6f7b62ea7ba4fe3b5824b24ac"
+}

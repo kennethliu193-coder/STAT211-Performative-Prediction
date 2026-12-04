@@ -1,0 +1,25 @@
+{
+  "stationarity_jacobian_max_error": 1.3798737763526248e-08,
+  "retraining_jacobian_max_error": 1.0908282106703027e-05,
+  "seeds": 12,
+  "round_budget": 300,
+  "mean_response_grid": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0,
+    40.0,
+    60.0,
+    80.0,
+    100.0
+  ],
+  "population_n": 18357,
+  "lambda_value": 0.054475132102195345,
+  "penalize_intercept": true,
+  "max_inner_gradient": 1.7663733264039125e-08,
+  "n_trajectories": 396,
+  "elapsed_seconds": 657.9078435897827
+}

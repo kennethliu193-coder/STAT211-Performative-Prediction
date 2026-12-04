@@ -1,0 +1,177 @@
+{
+  "purpose": "Compact scientific figures for 5-page NeurIPS course report; no model fitting.",
+  "source_sha256": {
+    "outputs/heterogeneity-pilot/phase2/outcome_counts.csv": "0692e6fb7e20ae5c00988b49cd7268d0706a27991033af15d092621796f26eb9",
+    "outputs/heterogeneity-pilot/extension/label_matched/summary.csv": "51da5bb9de6f5c600f3615ddd42a0d91fd4027a2a105e2242ea4f05da818268f",
+    "outputs/heterogeneity-pilot/extension/label_matched/trajectories.csv": "980aebbf57619ceab78e27185ab2d74bcbf62f9a32574ccbd34040aefca04455",
+    "outputs/delay-response-experiment/summary.json": "026c9bccc318d4b22b408a8a3e47d38138621a30a8d09e7587c239887a72e1f6",
+    "outputs/history-mixing-experiment/summary.json": "aba70ade3832bfa9f8d7c0c595e581be2eba4d419791d5aaec452cae2b0a7413",
+    "outputs/history-mixing-experiment/trajectories.csv": "71a55019d4a134943669f9c14779518397aec014af290c0c06e2e2a233a9fb3d"
+  },
+  "figure_dimensions_inches": {
+    "fig1_assignments": [
+      5.5,
+      1.9
+    ],
+    "fig2_delay_grid": [
+      5.5,
+      1.62
+    ],
+    "fig3_history_residuals": [
+      5.5,
+      1.7
+    ]
+  },
+  "figure1a_conditions": {
+    "mean_strength": 30,
+    "p": [
+      1,
+      0.25
+    ],
+    "assignment_seeds": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030,
+      2031,
+      2032,
+      2033,
+      2034,
+      2035,
+      2036,
+      2037
+    ],
+    "uniform_has_no_response_list_randomness": true,
+    "fixed_counts": [
+      12,
+      3
+    ],
+    "two_cycle_counts": [
+      0,
+      9
+    ]
+  },
+  "figure1b_conditions": {
+    "mean_strength": 5,
+    "eta": 1,
+    "rules": [
+      "high_risk_within_label",
+      "low_risk_within_label",
+      "stratified_random_0",
+      "stratified_random_1",
+      "stratified_random_10",
+      "stratified_random_11",
+      "stratified_random_2",
+      "stratified_random_3",
+      "stratified_random_4",
+      "stratified_random_5",
+      "stratified_random_6",
+      "stratified_random_7",
+      "stratified_random_8",
+      "stratified_random_9"
+    ],
+    "random_curve": "median across 12 fixed, label-matched responder lists; shaded min--max",
+    "random_update_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "high_points": 49,
+    "low_points": 57,
+    "random_median_initial": 0.010434760085974402,
+    "random_median_first_exact_zero_index": 19,
+    "all_12_random_final_gap_exact_zero": true,
+    "display_floor": 1e-16,
+    "display_rule": "Every value below1e-16, including exact0, displayed at1e-16; not a response-strength value."
+  },
+  "figure2_conditions": {
+    "delays": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "eta": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "mean_strength": 5,
+    "classification": "Original24-condition experiment; selected12 cells, no new runs."
+  },
+  "figure3_conditions": {
+    "scenario_ids": [
+      [
+        "parameter_eta_0.2",
+        "data_uniform_2",
+        "data_uniform_4"
+      ],
+      [
+        "parameter_eta_0.2",
+        "data_uniform_5",
+        "data_uniform_8"
+      ]
+    ],
+    "mean_strength": 5,
+    "response_delay": 0,
+    "residual": "Original unscaled ||G(theta_t)-theta_t||, not eta-scaled steps",
+    "stopped_curves_extended": false,
+    "terminal_G_residual_appended": true
+  },
+  "files": [
+    {
+      "path": "outputs/stat211-final-report/figures/fig1_assignments.pdf",
+      "bytes": 31503,
+      "sha256": "362bc4e107bd64326fbecad8405731c51df27bbb44385f7d1f75602899015eb1"
+    },
+    {
+      "path": "outputs/stat211-final-report/figures/fig1_assignments.png",
+      "bytes": 114452,
+      "sha256": "faeaefc91660f3db9ad96ece0f713de93176738c965ab5b5fe8e371a1195855f"
+    },
+    {
+      "path": "outputs/stat211-final-report/figures/fig2_delay_grid.pdf",
+      "bytes": 21429,
+      "sha256": "fb7e5fafc9d8d75a5995524f345b0d13ddaedbe2f0d5657b0bca2376c5da3541"
+    },
+    {
+      "path": "outputs/stat211-final-report/figures/fig2_delay_grid.png",
+      "bytes": 112434,
+      "sha256": "42b094f883030e898ad05c20fe13b51d4c4715efb2cd410025a55f71e00e82e7"
+    },
+    {
+      "path": "outputs/stat211-final-report/figures/fig3_history_residuals.pdf",
+      "bytes": 44788,
+      "sha256": "06cf8f72187bd1cfb7849c3baf58d71e2a00483f5ce82d3709864b6c1fc207e2"
+    },
+    {
+      "path": "outputs/stat211-final-report/figures/fig3_history_residuals.png",
+      "bytes": 125050,
+      "sha256": "0dcddbd237314164e530af8cb8943a62aefdc214deb69d062c25e8120fa805a4"
+    }
+  ]
+}

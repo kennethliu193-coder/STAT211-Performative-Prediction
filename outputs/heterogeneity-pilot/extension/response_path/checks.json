@@ -1,0 +1,47 @@
+{
+  "completed_utc": "2026-11-29T05:23:23.569077+00:00",
+  "plan_sha256": "2b19244a96badeb087e05346da8d7a1fdd6c4bf86f54136dcf7fab1af9a3bd1c",
+  "new_primary_conditions": 3,
+  "reused_primary_conditions": 2,
+  "total_path_points": 5,
+  "full_histogram_identical": true,
+  "full_coefficient_label_histogram_identical": true,
+  "population_fixed": true,
+  "initial_model_fixed": true,
+  "masks_fixed_within_trajectory": true,
+  "baseline_independent_distance": 3.3763131898756413e-12,
+  "baseline_independent_gradient": 1.1102230246251565e-16,
+  "max_primary_inner_gradient": 2.493231315847666e-14,
+  "max_independent_inner_gradient": 2.237793284010081e-16,
+  "independent_endpoint_orbit_checks": [
+    {
+      "alpha": 0.25,
+      "outcome": "two_cycle",
+      "independent_fixed_residual": 0.19610141438694786,
+      "independent_two_cycle_residual": 7.819842359360388e-11,
+      "independent_previous_to_current_residual": 5.000779346963892e-15,
+      "independent_gradient_final": 9.367506770274758e-17,
+      "independent_gradient_previous": 2.237793284010081e-16
+    },
+    {
+      "alpha": 0.5,
+      "outcome": "fixed",
+      "independent_fixed_residual": 7.721624238859134e-16,
+      "independent_two_cycle_residual": 7.721624238859134e-16,
+      "independent_previous_to_current_residual": 7.721624238859134e-16,
+      "independent_gradient_final": 1.0408340855860843e-16,
+      "independent_gradient_previous": 1.0408340855860843e-16
+    },
+    {
+      "alpha": 0.75,
+      "outcome": "fixed",
+      "independent_fixed_residual": 1.3326250864445496e-08,
+      "independent_two_cycle_residual": 3.3451997868962706e-08,
+      "independent_previous_to_current_residual": 2.075567460940774e-15,
+      "independent_gradient_final": 1.457167719820518e-16,
+      "independent_gradient_previous": 9.194034422677078e-17
+    }
+  ],
+  "elapsed_seconds": 1.1280004978179932,
+  "no_extra_conditions_or_selective_reruns": true
+}

@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-11-28",
+  "scope": "Targeted primary-source comparison, not exhaustive novelty certification",
+  "queries": [
+    "performative prediction heterogeneous response stability",
+    "performative prediction concentration response",
+    "performative prediction variance cost retraining",
+    "Alternative Microfoundations for Strategic Classification",
+    "Performative Federated Learning heterogeneous distribution shifts",
+    "Trust-Region Optimization for Performative Prediction without Response Modeling"
+  ],
+  "sources": [
+    {
+      "key": "perdomo2020performative",
+      "name": "Perdomo et al. — Performative Prediction",
+      "year": "ICML 2020",
+      "url": "https://proceedings.mlr.press/v119/perdomo20a.html",
+      "full": "https://proceedings.mlr.press/v119/perdomo20a/perdomo20a.pdf",
+      "location": "§3.2，Theorem 3.5；Example 3.4、Proposition 3.6；§5.2",
+      "priority": "基础必引",
+      "finding": "建立稳定性与RRM框架，已有不收敛反例；信用模拟使用统一线性特征响应。",
+      "relation": "我们继承框架与反馈机制，改变个人响应系数的分布。不能把循环震荡本身说成新发现。"
+    },
+    {
+      "key": "jagadeesan2021alternative",
+      "name": "Jagadeesan et al. — Alternative Microfoundations for Strategic Classification",
+      "year": "ICML 2021",
+      "url": "https://proceedings.mlr.press/v139/jagadeesan21a.html",
+      "full": "https://proceedings.mlr.press/v139/jagadeesan21a/jagadeesan21a.pdf",
+      "location": "§2.2.1，Setup 1、Proposition 2；Figure 1；§3.2",
+      "priority": "最接近，必引",
+      "finding": "在其阈值分类设定中，策略性与非策略性人群混合可以使稳定决策规则不再存在。",
+      "relation": "我们采用光滑线性响应与替代损失，固定均值后改变响应集中程度，研究仍存在固定点的吸引性。该文“局部稳定”的定义与我们的Jacobian局部渐近稳定不同。"
+    },
+    {
+      "key": "du2026trustregion",
+      "name": "Du, Xie & Dong — Trust-Region Optimization for Performative Prediction without Response Modeling",
+      "year": "2026预印本；2026-11-23提交",
+      "url": "https://arxiv.org/abs/2611.31492",
+      "full": "https://arxiv.org/html/2611.31492v1#A4.SS3",
+      "location": "§6.1；Appendix D.3，Effect of Response Distribution",
+      "priority": "直接重合，必引",
+      "finding": "明确保持平均响应矩阵相同，对比不同异质性结构，并评价PTRO优化表现。",
+      "relation": "不能声称首次固定平均响应比较异质性。我们的研究目标是集中式RRM固定点的失稳与周期；该文目标是performative risk的驻点与优化效率。其响应矩阵与特征相关，我们使用随机分配的非负标量系数。"
+    },
+    {
+      "key": "jin2024performative",
+      "name": "Jin et al. — Performative Federated Learning: A Solution to Model-Dependent and Heterogeneous Distribution Shifts",
+      "year": "AAAI 2024",
+      "url": "https://doi.org/10.1609/aaai.v38i11.29191",
+      "full": "https://xueruzhang.github.io/publication/aaai24.pdf",
+      "location": "§2.1；§2.3，Proposition 2.8；§4.2",
+      "priority": "理论边界，建议必引",
+      "finding": "允许异质分布响应；在共同光滑性与强凸性假设下，给出加权平均敏感度的收敛保证。",
+      "relation": "其主要算法问题是联邦训练；我们是集中式RRM。我们的结果不反驳平均敏感度充分条件：均值相同不代表全部正则性常数与局部Jacobian相同。"
+    },
+    {
+      "key": "miller2021outside",
+      "name": "Miller, Perdomo & Zrnic — Outside the Echo Chamber: Optimizing the Performative Risk",
+      "year": "ICML 2021",
+      "url": "https://proceedings.mlr.press/v139/miller21a.html",
+      "full": "https://proceedings.mlr.press/v139/miller21a/miller21a.pdf",
+      "location": "Introduction及主要优化结果",
+      "priority": "概念边界",
+      "finding": "直接研究performative risk优化，并强调稳定模型可能并非最优模型。",
+      "relation": "帮助准确限定我们的目标：训练动态和稳定性，不是最优预测风险、社会福利或新优化算法。"
+    },
+    {
+      "key": "brown2022stateful",
+      "name": "Brown, Hod & Kalemaj — Performative Prediction in a Stateful World",
+      "year": "AISTATS 2022",
+      "url": "https://proceedings.mlr.press/v151/brown22a.html",
+      "full": "https://proceedings.mlr.press/v151/brown22a/brown22a.pdf",
+      "location": "§1.1，Examples 1–2；RRM与Delayed RRM结果",
+      "priority": "补充背景",
+      "finding": "将环境状态与历史响应引入框架，包含不同群体反应速度不同的情形。",
+      "relation": "我们固定对当前模型的无记忆响应，研究响应强度的集中程度，不研究延迟或历史状态。"
+    },
+    {
+      "key": "hardt2026stable",
+      "name": "Hardt — Retraining Seeks Stable Signals",
+      "year": "2026预印本；2026-07-17提交",
+      "url": "https://arxiv.org/abs/2607.15623",
+      "full": "https://arxiv.org/html/2607.15623v1",
+      "location": "§3.2；§§4–5",
+      "priority": "近期稳定性背景",
+      "finding": "研究稳定信号、正则化及异质反馈下的重新训练；包含逐点反馈模型与仿射算子。",
+      "relation": "我们的例子是标签不变、特征响应下的参数化学习，其RRM映射非线性。该文说明异质反馈与稳定性的联系已有研究。"
+    },
+    {
+      "key": "hu2019disparate",
+      "name": "Hu, Immorlica & Vaughan — The Disparate Effects of Strategic Manipulation",
+      "year": "FAT* 2019",
+      "url": "https://arxiv.org/abs/1808.08646",
+      "full": "https://arxiv.org/pdf/1808.08646",
+      "location": "§2群体成本模型；§§3–4均衡及补贴",
+      "priority": "经济学动机",
+      "finding": "不同群体的调整成本不同，可以产生不同分类错误及福利结果。",
+      "relation": "可为响应能力不同提供动机。我们没有识别真实受保护群体或福利影响，且固定的是响应系数均值，不是成本均值。"
+    }
+  ]
+}

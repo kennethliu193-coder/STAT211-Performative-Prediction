@@ -1,0 +1,12 @@
+{
+  "analysis_plan_sha256": "e6cd025f4015f55e08b93150d7f467c0df0ffacaecc1e4183f94c6ce447758f5",
+  "conditions": 4,
+  "total_followup_updates": 202,
+  "tail_metrics_recomputed_from_trajectory_csv": true,
+  "prediction_counts_and_units_checked": true,
+  "local_step_sufficient_interval_upper_open": 0.3711193312701181,
+  "partial_step_chosen_before_trajectories": 0.2,
+  "predicted_local_spectral_radius": 0.8,
+  "new_method_claim": false,
+  "scope": "One empirical population, simulated feature responses, offline historical-label matching; local analysis and finite trajectories, no global convergence theorem or real-world policy benefit."
+}

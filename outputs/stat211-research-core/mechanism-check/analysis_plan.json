@@ -1,0 +1,43 @@
+{
+  "planned_client_date": "2026-11-29",
+  "status": "Exploratory follow-up specified after original endpoints and local derivative diagnostics, before any of the four follow-up trajectories. Not external preregistration.",
+  "question": "Is the observed low-risk response-list cycle attributable to one adjustable feature, and can a fixed-point-preserving partial deployment stabilize the unchanged full response model?",
+  "fixed": {
+    "source": "outputs/heterogeneity-pilot/extension/label_matched",
+    "assignment": "low_risk_within_label",
+    "population_n": 18357,
+    "responders": 4589,
+    "positive_responders": 2089,
+    "mean_response": 5,
+    "lambda": "1000/n",
+    "penalty": "full L2 including intercept",
+    "baseline_model": "same original regularized logistic fit to original X and historical y",
+    "response_reset": "original X each iteration",
+    "coefficient_histogram": "original exact empirical mean and responder-label matching retained",
+    "adjustable_features_full": [0, 5, 7]
+  },
+  "conditions": [
+    {"name":"freeze_utilization","response_features":[5,7],"deployment_step":1},
+    {"name":"freeze_open_credit_lines","response_features":[0,7],"deployment_step":1},
+    {"name":"freeze_real_estate_lines","response_features":[0,5],"deployment_step":1},
+    {"name":"partial_deployment_0.2","response_features":[0,5,7],"deployment_step":0.2}
+  ],
+  "step_choice": "A single rounded eta=0.2, chosen from the existing low-list diagnostic root's complete spectrum (-4.389102,-2.699861,-1.281367 and zeros). No trajectory-based step search. Local stability of this particular root does not imply convergence from baseline or root uniqueness.",
+  "max_updates": 300,
+  "diagnostics": {
+    "fixed": "at least26 updates and max(last10 undamped G(theta)-theta norms)<1e-6",
+    "two_cycle": "at least41 updates and min(last10 actual deployment-step gaps)>1e-4 and max(last10 two-step gaps)<1e-7; independently verify final orbit",
+    "unresolved": "neither criterion before300; no retuning or extra iterations"
+  },
+  "checks": [
+    "Original n/y/baseline, exact response histogram and coefficient-label joint counts match saved primary analysis",
+    "No-response model's first-order gradient tolerance",
+    "Every new logistic subproblem gradient infnorm <=1e-9",
+    "New final states cold-start checked with independent optimizer",
+    "For partial deployment, verify original full-response G(theta)-theta residual and agreement/distance to saved diagnostic root",
+    "Differentiate feature-feedback removal from removing a feature from classifier; all feature columns remain fitted"
+  ],
+  "prediction_audit": "Separately analyze all14 saved original mean5 endpoints on fixed original X and on model-dependent response-adjusted X. Predicted-probability absolute changes and p>0.5 classification flips are descriptive in-sample diagnostics, not lending decisions, measured harms, fairness or external accuracy.",
+  "interpretation": "Local frozen-root column deletions did not stabilize any one deletion; do not preclaim a single driving feature. Actual ablations recompute entire dynamics and may reach other roots. Partial deployment is a standard technique, not a new algorithm. Report all four cases, including failures and unresolved outcomes.",
+  "stopping": "No additional masks, response strengths, seeds, step sizes or feature combinations. Decide the research claim from these four tests and existing prediction audit. Do not rewrite presentation in this follow-up."
+}

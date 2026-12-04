@@ -1,0 +1,34 @@
+[
+  {
+    "p": 1.0,
+    "mean": 0.8,
+    "second_moment": 0.6400000000000001,
+    "fixed_point": 1.0817302379586524,
+    "fixed_point_derivative": -0.8100967382454821,
+    "mean_threshold": 1.153689732987167,
+    "tail_values": [
+      1.081730237958652,
+      1.0817302379586529
+    ],
+    "closed_form_optimizer_error": 2.220446049250313e-16,
+    "free_intercept_normal_equation_error": 2.220446049250313e-16
+  },
+  {
+    "p": 0.25,
+    "mean": 0.8,
+    "second_moment": 2.5600000000000005,
+    "fixed_point": 0.7672104857940644,
+    "fixed_point_derivative": -1.1560684656265288,
+    "mean_threshold": 0.5768448664935835,
+    "tail_values": [
+      0.27920299764020057,
+      1.5389788205416175
+    ],
+    "closed_form_optimizer_error": 2.220446049250313e-16,
+    "free_intercept_normal_equation_error": 1.1102230246251565e-16,
+    "cycle_low": 0.2792029976402006,
+    "cycle_high": 1.5389788205416175,
+    "cycle_equation_error": 5.551115123125783e-17,
+    "cycle_multiplier": 0.5199218750000001
+  }
+]

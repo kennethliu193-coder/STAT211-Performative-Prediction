@@ -1,0 +1,47 @@
+{
+  "checked_date": "2026-12-03",
+  "paper": "Tight Lower Bounds and Improved Convergence in Performative Prediction",
+  "authors": ["Pedram Khorsandi", "Rushil Gupta", "Mehrnaz Mofakhami", "Simon Lacoste-Julien", "Gauthier Gidel"],
+  "venue": "NeurIPS 2025",
+  "official_abstract": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ae46ab496a23c812d35f68d40ae03beb-Abstract-Conference.html",
+  "official_pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/ae46ab496a23c812d35f68d40ae03beb-Paper-Conference.pdf",
+  "pdf_filename": "Khorsandi_etal_NeurIPS2025.pdf",
+  "pdf_sha256": "78434d9dae212c9e43ede2ded7ba13e83bfe7f314f687c69790cd6b759c5f3b1",
+  "pdf_pages": 44,
+  "algorithm": {
+    "page6_equation12": "theta[t+1] = argmin_theta E_{z~D_t}[loss(f_theta(x),y)]",
+    "page6_equation13": "Affine coefficients sum to one; the displayed definition does not separately state coefficient nonnegativity.",
+    "page7_equation14": "D_t = 0.5 D(f_theta[t]) + 0.5 D(f_theta[t-1])",
+    "page9_experiment_rule": "D_t is the uniform mixture of the most recent tau model-induced distributions, including the current one.",
+    "experiment_windows": ["1", "2", "4", "t/2", "all"],
+    "implementation_meaning": "Fit one model to the mixture of snapshot risks; do not average input features or fitted parameters.",
+    "startup": "No complete startup pseudocode is given. The results text says larger windows initially follow the same updates as smaller windows. Truncating to actually available snapshots is an explicit implementation choice, not a verbatim published algorithm.",
+    "indexing_caution": "The generic equation13 uses upper limit t-1, while equation14 and section7 include current t; identify implemented time indices explicitly."
+  },
+  "published_credit_experiment": {
+    "data": "Give Me Some Credit",
+    "feedback": "Resample-if-Rejected (RIR), not the original linear-utility/quadratic-cost feature translation",
+    "model_description": "Scaled sigmoid after the second layer; predictions in [0,1-delta].",
+    "delta": 0.55,
+    "max_outer_iterations": 50,
+    "optimizer": "Adam",
+    "learning_rate": 0.0003,
+    "hardware": "A100-40G",
+    "runs_averaged": 500,
+    "paired_randomness": "Within each run the methods share initialization and RIR sampling randomness; sampling varies across runs.",
+    "primary_metric": "Absolute loss shift before/after performative distribution change at the same model (equation20).",
+    "cost_note": "The paper explicitly notes time-per-iteration and memory costs increase with the snapshot aggregation window.",
+    "locations": ["section7 pp9-10", "appendixI p32"]
+  },
+  "applicability_to_current_project": {
+    "positioning": "Transfer the published snapshot-aggregation idea to the existing heterogeneous feature-translation simulator; do not claim exact reproduction of the RIR credit experiment.",
+    "global_theorem_not_invoked": "Theorem4 relies on finite Pearson-chi-square sensitivity, norm equivalence, prediction-level strong convexity/bounded gradients and a convex compact function space. These conditions have not been established for the current empirical simulator.",
+    "atomic_distribution_issue": "Generic translated responder atoms are absent from the other empirical distribution's support, so absolute continuity fails and Pearson chi-square divergence is generally infinite. Thus the paper's chi-square-based global convergence guarantee cannot be imported.",
+    "legitimate_comparison": "Use nonnegative normalized weights, retain the same full-L2 regularization strength, evaluate unscaled original-map PS residuals and history consistency, and report algorithmic data-processing costs separately from diagnostic fits."
+  },
+  "official_repository": {
+    "url": "https://github.com/pedramkho/bounds_in_performative_prediction",
+    "observed_files": ["LICENSE", "README.md"],
+    "runnable_experiment_code_observed": false
+  }
+}

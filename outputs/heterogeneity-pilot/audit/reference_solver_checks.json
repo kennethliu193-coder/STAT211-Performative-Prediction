@@ -1,0 +1,26 @@
+[
+  {
+    "mu": 0.0,
+    "p": 1.0,
+    "objective_difference": 1.1102230246251565e-15,
+    "parameter_difference": 1.6902841373337403e-07
+  },
+  {
+    "mu": 30.0,
+    "p": 1.0,
+    "objective_difference": 9.992007221626409e-16,
+    "parameter_difference": 1.3082199740844563e-07
+  },
+  {
+    "mu": 30.0,
+    "p": 0.25,
+    "objective_difference": 3.9968028886505635e-15,
+    "parameter_difference": 3.12000246559918e-07
+  },
+  {
+    "mu": 100.0,
+    "p": 0.25,
+    "objective_difference": 3.9968028886505635e-15,
+    "parameter_difference": 2.366220594389686e-07
+  }
+]

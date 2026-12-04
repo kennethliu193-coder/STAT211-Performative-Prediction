@@ -1,0 +1,1079 @@
+{
+  "created_utc": "2026-11-29T08:08:59.754658+00:00",
+  "assignment": "low_risk_within_label",
+  "mean_response": 5,
+  "population_n": 18357,
+  "phase_definition": {
+    "a": "saved theta (last/current state)",
+    "b": "saved theta_prev (previous state)",
+    "note": "Cycle phase labeling is arbitrary; signed direction is not a permanent trend."
+  },
+  "additional_RRM_conditions": 0,
+  "additional_fits": 0,
+  "coordinate_decomposition": [
+    {
+      "index": 0,
+      "name": "RevolvingUtilizationOfUnsecuredLines",
+      "strategic": true,
+      "a_current": 0.19654976724042947,
+      "b_previous": -0.21068016610136714,
+      "delta_a_minus_b": 0.4072299333417966,
+      "share_of_parameter_difference_squared": 0.9998409495479349,
+      "opposite_nonzero_sign": true,
+      "absolute_magnitude_change": -0.01413039886093767,
+      "squared_value_change": -0.005754321386232643,
+      "fixed_logit_contribution": {
+        "signed": {
+          "mean": -0.0028678332813383226,
+          "min": -0.009347215516811848,
+          "p01": -0.009347215516811848,
+          "p50": -0.0086903505764744,
+          "p90": -0.007762907624279916,
+          "p99": -0.007145247766025506,
+          "max": 14.78808998047515
+        },
+        "absolute": {
+          "mean": 0.014261224040446495,
+          "min": 0.0009513315335388752,
+          "p01": 0.007220634023963181,
+          "p50": 0.008695375058948764,
+          "p90": 0.009330631845166568,
+          "p99": 0.009347215516811848,
+          "max": 14.78808998047515
+        }
+      },
+      "fixed_X_column": {
+        "mean": -0.007042294896655574,
+        "min": -0.022953164174615168,
+        "p01": -0.022953164174615168,
+        "p50": -0.021340156665694828,
+        "p90": -0.0190627136875136,
+        "p99": -0.017545978772705667,
+        "max": 36.31385801903515
+      }
+    },
+    {
+      "index": 1,
+      "name": "age",
+      "strategic": false,
+      "a_current": -0.4776842170190958,
+      "b_previous": -0.4778722425773971,
+      "delta_a_minus_b": 0.00018802555830127465,
+      "share_of_parameter_difference_squared": 2.131499853477933e-07,
+      "opposite_nonzero_sign": false,
+      "absolute_magnitude_change": -0.00018802555830127465,
+      "squared_value_change": -0.00017966903680402546,
+      "fixed_logit_contribution": {
+        "signed": {
+          "mean": -2.9616199029956045e-05,
+          "min": -0.0003947739385769932,
+          "p01": -0.0003556742374699017,
+          "p50": -4.287662861316951e-05,
+          "p90": 0.0002177880454341073,
+          "p99": 0.00043935301837429267,
+          "max": 0.0006478847576121141
+        },
+        "absolute": {
+          "mean": 0.00015147404365102235,
+          "min": 3.7769275060779794e-06,
+          "p01": 3.7769275060779794e-06,
+          "p50": 0.0001341092645297164,
+          "p90": 0.00030354130266044635,
+          "p99": 0.00043935301837429267,
+          "max": 0.0006478847576121141
+        }
+      },
+      "fixed_X_column": {
+        "mean": -0.15751156011727835,
+        "min": -2.0995759413964574,
+        "p01": -1.8916270781656312,
+        "p50": -0.2280361723190205,
+        "p90": 1.158289582553155,
+        "p99": 2.3366664741945042,
+        "max": 3.445727078092245
+      }
+    },
+    {
+      "index": 2,
+      "name": "NumberOfTime30-59DaysPastDueNotWorse",
+      "strategic": false,
+      "a_current": 0.5205703595679205,
+      "b_previous": 0.5201338514645801,
+      "delta_a_minus_b": 0.0004365081033403939,
+      "share_of_parameter_difference_squared": 1.1487781168279594e-06,
+      "opposite_nonzero_sign": false,
+      "absolute_magnitude_change": 0.0004365081033403939,
+      "squared_value_change": 0.0004542758212961462,
+      "fixed_logit_contribution": {
+        "signed": {
+          "mean": 8.350858713941939e-05,
+          "min": -4.762357981028745e-05,
+          "p01": -4.762357981028745e-05,
+          "p50": -4.762357981028745e-05,
+          "p90": 0.00020186527220772242,
+          "p99": 0.0007008429762437422,
+          "max": 0.012177330169072196
+        },
+        "absolute": {
+          "mean": 0.00014952316533044048,
+          "min": 4.762357981028745e-05,
+          "p01": 4.762357981028745e-05,
+          "p50": 4.762357981028745e-05,
+          "p90": 0.00020186527220772242,
+          "p99": 0.0007008429762437422,
+          "max": 0.012177330169072196
+        }
+      },
+      "fixed_X_column": {
+        "mean": 0.19131050832817745,
+        "min": -0.10910125023074325,
+        "p01": -0.10910125023074325,
+        "p50": -0.10910125023074325,
+        "p90": 0.462454810490209,
+        "p99": 1.6055669319321135,
+        "max": 27.897145725095914
+      }
+    },
+    {
+      "index": 3,
+      "name": "DebtRatio",
+      "strategic": false,
+      "a_current": -0.029141847712692057,
+      "b_previous": -0.029366052944113267,
+      "delta_a_minus_b": 0.0002242052314212102,
+      "share_of_parameter_difference_squared": 3.0307004749729917e-07,
+      "opposite_nonzero_sign": false,
+      "absolute_magnitude_change": -0.0002242052314212102,
+      "squared_value_change": -1.3117777406728283e-05,
+      "fixed_logit_contribution": {
+        "signed": {
+          "mean": -4.336254554434295e-07,
+          "min": -1.4050323055142071e-05,
+          "p01": -1.4050323055142071e-05,
+          "p50": -1.3881788752087554e-05,
+          "p90": -1.3607574084188758e-05,
+          "p99": 0.00019379836950548802,
+          "max": 0.010977927524597588
+        },
+        "absolute": {
+          "mean": 2.6852495465606175e-05,
+          "min": 3.7382356219561437e-07,
+          "p01": 1.286270035718269e-05,
+          "p50": 1.3885894844528119e-05,
+          "p90": 1.4039159497744431e-05,
+          "p99": 0.00019379836950548802,
+          "max": 0.010977927524597588
+        }
+      },
+      "fixed_X_column": {
+        "mean": -0.0019340559214195419,
+        "min": -0.0626672400375261,
+        "p01": -0.0626672400375261,
+        "p50": -0.061915543469224836,
+        "p90": -0.060692491419276746,
+        "p99": 0.8643793379709442,
+        "max": 48.96374386542997
+      }
+    },
+    {
+      "index": 4,
+      "name": "MonthlyIncome",
+      "strategic": false,
+      "a_current": -0.1660563506738591,
+      "b_previous": -0.16571170980085062,
+      "delta_a_minus_b": -0.00034464087300847823,
+      "share_of_parameter_difference_squared": 7.161188355325356e-07,
+      "opposite_nonzero_sign": false,
+      "absolute_magnitude_change": 0.00034464087300847823,
+      "squared_value_change": 0.00011434083399833317,
+      "fixed_logit_contribution": {
+        "signed": {
+          "mean": 1.151950416558173e-05,
+          "min": -0.0058299364149447174,
+          "p01": -0.0004391630372140269,
+          "p50": 4.001681858425669e-05,
+          "p90": 0.00011189379695399922,
+          "p99": 0.0001598117825338276,
+          "max": 0.0001598117825338276
+        },
+        "absolute": {
+          "mean": 8.287594230420036e-05,
+          "min": 1.8658367689901555e-08,
+          "p01": 1.6824301203940052e-06,
+          "p50": 6.7569660292658e-05,
+          "p90": 0.00013824868902290483,
+          "p99": 0.0004391630372140269,
+          "max": 0.0058299364149447174
+        }
+      },
+      "fixed_X_column": {
+        "mean": -0.03342466047344985,
+        "min": -0.4637052510306756,
+        "p01": -0.4637052510306756,
+        "p50": -0.11611164466633728,
+        "p90": 0.3000274208730501,
+        "p99": 1.274262780791016,
+        "max": 16.915975067186242
+      }
+    },
+    {
+      "index": 5,
+      "name": "NumberOfOpenCreditLinesAndLoans",
+      "strategic": true,
+      "a_current": -0.017791802254914033,
+      "b_previous": -0.019985748925872286,
+      "delta_a_minus_b": 0.002193946670958253,
+      "share_of_parameter_difference_squared": 2.9020418227070997e-05,
+      "opposite_nonzero_sign": false,
+      "absolute_magnitude_change": -0.002193946670958253,
+      "squared_value_change": -8.288193265004116e-05,
+      "fixed_logit_contribution": {
+        "signed": {
+          "mean": -9.935698260147075e-05,
+          "min": -0.0037147338744064743,
+          "p01": -0.0037147338744064743,
+          "p50": -0.00032169206801126724,
+          "p90": 0.0026472195125845388,
+          "p99": 0.006888521770578548,
+          "max": 0.020460688996159375
+        },
+        "absolute": {
+          "mean": 0.0017601875554210179,
+          "min": 0.00010243815778813359,
+          "p01": 0.00010243815778813359,
+          "p50": 0.0015940827454094697,
+          "p90": 0.003290603648607073,
+          "p99": 0.006888521770578548,
+          "max": 0.020460688996159375
+        }
+      },
+      "fixed_X_column": {
+        "mean": -0.045286872245656945,
+        "min": -1.6931741885886338,
+        "p01": -1.6931741885886338,
+        "p50": -0.14662711371683496,
+        "p90": 1.206601576795989,
+        "p99": 3.1397854203857376,
+        "max": 9.325973719872932
+      }
+    },
+    {
+      "index": 6,
+      "name": "NumberOfTimes90DaysLate",
+      "strategic": false,
+      "a_current": 0.3517733265733402,
+      "b_previous": 0.35109940686452357,
+      "delta_a_minus_b": 0.0006739197088166393,
+      "share_of_parameter_difference_squared": 2.7382169115351393e-06,
+      "opposite_nonzero_sign": false,
+      "absolute_magnitude_change": 0.0006739197088166393,
+      "squared_value_change": 0.0004736797878536064,
+      "fixed_logit_contribution": {
+        "signed": {
+          "mean": 0.00011669248757069362,
+          "min": -4.121489797090456e-05,
+          "p01": -4.121489797090456e-05,
+          "p50": -4.121489797090456e-05,
+          "p90": 0.00015326385925063971,
+          "p99": 0.0011256576453583611,
+          "max": 0.019017703309740435
+        },
+        "absolute": {
+          "mean": 0.00018478900963080883,
+          "min": 4.121489797090456e-05,
+          "p01": 4.121489797090456e-05,
+          "p50": 4.121489797090456e-05,
+          "p90": 0.00015326385925063971,
+          "p99": 0.0011256576453583611,
+          "max": 0.019017703309740435
+        }
+      },
+      "fixed_X_column": {
+        "mean": 0.17315488187101438,
+        "min": -0.06115698566417553,
+        "p01": -0.06115698566417553,
+        "p50": -0.06115698566417553,
+        "p90": 0.2274215418328712,
+        "p99": 1.6703141793181049,
+        "max": 28.219538709046404
+      }
+    },
+    {
+      "index": 7,
+      "name": "NumberRealEstateLoansOrLines",
+      "strategic": true,
+      "a_current": 0.04922537131134834,
+      "b_previous": 0.050205880391961805,
+      "delta_a_minus_b": -0.0009805090806134648,
+      "share_of_parameter_difference_squared": 5.796352295230269e-06,
+      "opposite_nonzero_sign": false,
+      "absolute_magnitude_change": -0.0009805090806134648,
+      "squared_value_change": -9.749324519185872e-05,
+      "fixed_logit_contribution": {
+        "signed": {
+          "mean": 6.358542347142296e-06,
+          "min": -0.023841942505051845,
+          "p01": -0.003366122841007355,
+          "p50": 4.651376966672617e-05,
+          "p90": 0.0008996729223352466,
+          "p99": 0.0008996729223352466,
+          "max": 0.0008996729223352466
+        },
+        "absolute": {
+          "mean": 0.0007309296155894294,
+          "min": 4.651376966672617e-05,
+          "p01": 4.651376966672617e-05,
+          "p50": 0.0008066453830017943,
+          "p90": 0.0008996729223352466,
+          "p99": 0.003366122841007355,
+          "max": 0.023841942505051845
+        }
+      },
+      "fixed_X_column": {
+        "mean": -0.00648493978573252,
+        "min": -0.9175569508977497,
+        "p01": -0.9175569508977497,
+        "p50": -0.04743838745238789,
+        "p90": 0.8226801759929739,
+        "p99": 3.433035866329059,
+        "max": 24.315881389017743
+      }
+    },
+    {
+      "index": 8,
+      "name": "NumberOfTime60-89DaysPastDueNotWorse",
+      "strategic": false,
+      "a_current": 0.13435744208531372,
+      "b_previous": 0.13402471086264303,
+      "delta_a_minus_b": 0.0003327312226706902,
+      "share_of_parameter_difference_squared": 6.674805961079558e-07,
+      "opposite_nonzero_sign": false,
+      "absolute_magnitude_change": 0.0003327312226706902,
+      "squared_value_change": 8.929912189336447e-05,
+      "fixed_logit_contribution": {
+        "signed": {
+          "mean": 4.870632391349399e-05,
+          "min": -1.81260446144674e-05,
+          "p01": -1.81260446144674e-05,
+          "p50": -1.81260446144674e-05,
+          "p90": 7.837688853017092e-05,
+          "p99": 0.0003678856879640859,
+          "max": 0.009439161403560088
+        },
+        "absolute": {
+          "mean": 7.978433928614456e-05,
+          "min": 1.81260446144674e-05,
+          "p01": 1.81260446144674e-05,
+          "p50": 1.81260446144674e-05,
+          "p90": 7.837688853017092e-05,
+          "p99": 0.0003678856879640859,
+          "max": 0.009439161403560088
+        }
+      },
+      "fixed_X_column": {
+        "mean": 0.146383388738061,
+        "min": -0.054476536553971236,
+        "p01": -0.054476536553971236,
+        "p50": -0.054476536553971236,
+        "p90": 0.23555615821404854,
+        "p99": 1.105654242518108,
+        "max": 28.368727550711967
+      }
+    },
+    {
+      "index": 9,
+      "name": "NumberOfDependents",
+      "strategic": false,
+      "a_current": 0.15467804460486115,
+      "b_previous": 0.1547573308120157,
+      "delta_a_minus_b": -7.928620715455525e-05,
+      "share_of_parameter_difference_squared": 3.790066403090951e-08,
+      "opposite_nonzero_sign": false,
+      "absolute_magnitude_change": -7.928620715455525e-05,
+      "squared_value_change": -2.4533957276248047e-05,
+      "fixed_logit_contribution": {
+        "signed": {
+          "mean": -5.291472813120696e-06,
+          "min": -0.0013220166261656066,
+          "p01": -0.0002173539672335841,
+          "p50": 5.881169749942149e-05,
+          "p90": 5.881169749942149e-05,
+          "p99": 5.881169749942149e-05,
+          "max": 5.881169749942149e-05
+        },
+        "absolute": {
+          "mean": 6.583000503238682e-05,
+          "min": 1.0229718683829914e-05,
+          "p01": 1.0229718683829914e-05,
+          "p50": 5.881169749942149e-05,
+          "p90": 0.00014831255105033272,
+          "p99": 0.0002173539672335841,
+          "max": 0.0013220166261656066
+        }
+      },
+      "fixed_X_column": {
+        "mean": 0.06673888186889616,
+        "min": -0.7417645465721154,
+        "p01": -0.7417645465721154,
+        "p50": -0.7417645465721154,
+        "p90": 1.8705971236740093,
+        "p99": 2.741384347089384,
+        "max": 16.673979921735384
+      }
+    },
+    {
+      "index": 10,
+      "name": "intercept",
+      "strategic": false,
+      "a_current": -0.4211684695221084,
+      "b_previous": -0.4256001304889648,
+      "delta_a_minus_b": 0.004431660966856377,
+      "share_of_parameter_difference_squared": 0.00011840896638581151,
+      "opposite_nonzero_sign": false,
+      "absolute_magnitude_change": -0.004431660966856377,
+      "squared_value_change": -0.0037525913526287036,
+      "fixed_logit_contribution": {
+        "signed": {
+          "mean": 0.004431660966856377,
+          "min": 0.004431660966856377,
+          "p01": 0.004431660966856377,
+          "p50": 0.004431660966856377,
+          "p90": 0.004431660966856377,
+          "p99": 0.004431660966856377,
+          "max": 0.004431660966856377
+        },
+        "absolute": {
+          "mean": 0.004431660966856377,
+          "min": 0.004431660966856377,
+          "p01": 0.004431660966856377,
+          "p50": 0.004431660966856377,
+          "p90": 0.004431660966856377,
+          "p99": 0.004431660966856377,
+          "max": 0.004431660966856377
+        }
+      },
+      "fixed_X_column": {
+        "mean": 1.0,
+        "min": 1.0,
+        "p01": 1.0,
+        "p50": 1.0,
+        "p90": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      }
+    }
+  ],
+  "parameter_difference_norm": 0.40726232225794784,
+  "strategic_indices": [
+    0,
+    5,
+    7
+  ],
+  "strategic_names": [
+    "RevolvingUtilizationOfUnsecuredLines",
+    "NumberOfOpenCreditLinesAndLoans",
+    "NumberRealEstateLoansOrLines"
+  ],
+  "strategic_vectors": {
+    "Pa": [
+      0.19654976724042947,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.017791802254914033,
+      0.0,
+      0.04922537131134834,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Pb": [
+      -0.21068016610136714,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.019985748925872286,
+      0.0,
+      0.050205880391961805,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Pa_squared_norm": 0.041371496410485084,
+    "Pb_squared_norm": 0.047306192974559624,
+    "Pa_squared_norm_minus_Pb_squared_norm": -0.00593469656407454,
+    "relative_squared_norm_difference_over_average": 0.13384869644732564,
+    "projected_vector_difference_norm": 0.4072370236233639,
+    "projected_absolute_magnitude_vector_difference_norm": 0.014333281969645435,
+    "strategic_squared_changes": [
+      -0.005754321386232643,
+      -8.288193265004116e-05,
+      -9.749324519185872e-05
+    ]
+  },
+  "exact_logit_identity": {
+    "formula": "logit_a(response(X,a,e)) - logit_b(response(X,b,e)) = X@(a-b) - e*(||P a||^2 - ||P b||^2)",
+    "max_absolute_numeric_residual": 6.938893903907228e-15,
+    "fixed_original_X_logit_difference": {
+      "signed": {
+        "mean": 0.0016959148507543938,
+        "min": -0.016375307009418964,
+        "p01": -0.007650875298171886,
+        "p50": -0.0045046412725182,
+        "p90": -0.0014516014118539948,
+        "p99": 0.003736608802054236,
+        "max": 14.789534599161218
+      },
+      "absolute": {
+        "mean": 0.010173025135417806,
+        "min": 2.5846965084810186e-07,
+        "p01": 0.00021788613704814725,
+        "p50": 0.004545518315338493,
+        "p90": 0.0064637760797156005,
+        "p99": 0.008444494943576759,
+        "max": 14.789534599161218
+      }
+    },
+    "response_squared_norm_correction": {
+      "signed": {
+        "mean": 0.029673482820372698,
+        "min": 0.0,
+        "p01": 0.0,
+        "p50": 0.0,
+        "p90": 0.11870039750132527,
+        "p99": 0.11870039750132527,
+        "max": 0.11870039750132527
+      },
+      "absolute": {
+        "mean": 0.029673482820372698,
+        "min": 0.0,
+        "p01": 0.0,
+        "p50": 0.0,
+        "p90": 0.11870039750132527,
+        "p99": 0.11870039750132527,
+        "max": 0.11870039750132527
+      }
+    },
+    "joint_induced_logit_difference": {
+      "signed": {
+        "mean": 0.03136939767112713,
+        "min": -0.016375307009419027,
+        "p01": -0.007594787071324536,
+        "p50": -0.00377523803631713,
+        "p90": 0.11512440291880965,
+        "p99": 0.11964743700458143,
+        "max": 14.908234996662546
+      },
+      "absolute": {
+        "mean": 0.03791450507865104,
+        "min": 2.5770617982368016e-06,
+        "p01": 0.00035638875776016876,
+        "p50": 0.005389876059291088,
+        "p90": 0.11512440291880965,
+        "p99": 0.11964743700458143,
+        "max": 14.908234996662546
+      }
+    },
+    "response_correction_for_responders": 0.11870039750132527
+  },
+  "fixed_original_X_probability_difference": {
+    "signed": {
+      "mean": -0.0002141009089415267,
+      "min": -0.004062468301952782,
+      "p01": -0.0018619754493831575,
+      "p50": -0.0010121607025479484,
+      "p90": -0.00030878417390738376,
+      "p99": 0.0004973299840354905,
+      "max": 0.9983309859854361
+    },
+    "absolute": {
+      "mean": 0.0017245933070970572,
+      "min": 9.103828801926284e-15,
+      "p01": 2.4462619777214644e-05,
+      "p50": 0.0010156619324057092,
+      "p90": 0.0015254125353267758,
+      "p99": 0.0018803408939767872,
+      "max": 0.9983309859854361
+    }
+  },
+  "own_induced_X_probability_difference": {
+    "signed": {
+      "mean": 0.0032089670230495827,
+      "min": -0.004062468301952782,
+      "p01": -0.0018588910324507202,
+      "p50": -0.00090038168617812,
+      "p90": 0.01362028043511312,
+      "p99": 0.019080191169633158,
+      "max": 0.9976032154921707
+    },
+    "absolute": {
+      "mean": 0.004778769998741644,
+      "min": 9.103828801926284e-15,
+      "p01": 4.011980976753371e-05,
+      "p50": 0.0012844742460335068,
+      "p90": 0.01362028043511312,
+      "p99": 0.019080191169633158,
+      "max": 0.9976032154921707
+    }
+  },
+  "raw_utilization_context": {
+    "population_summary": {
+      "mean": 4.089723732411886,
+      "min": 0.0,
+      "p01": 0.0,
+      "p50": 0.414606831,
+      "p90": 0.9999999,
+      "p99": 1.389860860359999,
+      "max": 9340.0
+    },
+    "complete_case_mean_before_standardization": 5.8998725097255065,
+    "complete_case_std_before_standardization": 257.03961618722764,
+    "population_standardized_summary": {
+      "mean": -0.007042294896655574,
+      "min": -0.022953164174615168,
+      "p01": -0.022953164174615168,
+      "p50": -0.021340156665694828,
+      "p90": -0.0190627136875136,
+      "p99": -0.017545978772705667,
+      "max": 36.31385801903515
+    },
+    "note": "Extreme relative to this dataset is descriptive, not evidence of a bad observation. No records removed."
+  },
+  "largest_five_fixed_original_X_probability_differences": [
+    {
+      "population_position_zero_based": 3104,
+      "source_csv_row_id": 8200,
+      "historical_label": 0,
+      "responder": true,
+      "epsilon": 20.00108956199608,
+      "raw_features": {
+        "RevolvingUtilizationOfUnsecuredLines": 9340.0,
+        "age": 62.0,
+        "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+        "DebtRatio": 0.186907943,
+        "MonthlyIncome": 8233.0,
+        "NumberOfOpenCreditLinesAndLoans": 2.0,
+        "NumberOfTimes90DaysLate": 0.0,
+        "NumberRealEstateLoansOrLines": 1.0,
+        "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+        "NumberOfDependents": 3.0
+      },
+      "standardized_utilization": 36.31385801903515,
+      "raw_utilization_empirical_percentile_in_population": 1.0,
+      "fixed_original_X": {
+        "probability_a_current": 0.9986002750706203,
+        "probability_b_previous": 0.0002692890851841522,
+        "absolute_probability_change": 0.9983309859854361,
+        "logit_a_current": 6.570078835220628,
+        "logit_b_previous": -8.21945576394059,
+        "logit_difference": 14.789534599161218,
+        "utilization_coordinate_logit_contribution": 14.78808998047515,
+        "other_coordinates_logit_contribution": 0.0014446186860688215
+      },
+      "own_induced_X": {
+        "probability_a_current": 0.9968038397421827,
+        "probability_b_previous": 0.00010456143826210318,
+        "absolute_probability_change": 0.9966992783039206,
+        "logit_difference": 14.908234996662546,
+        "response_norm_square_correction": 0.11870039750132527
+      }
+    },
+    {
+      "population_position_zero_based": 9287,
+      "source_csv_row_id": 6851,
+      "historical_label": 0,
+      "responder": false,
+      "epsilon": 0.0,
+      "raw_features": {
+        "RevolvingUtilizationOfUnsecuredLines": 8497.0,
+        "age": 28.0,
+        "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+        "DebtRatio": 0.404930184,
+        "MonthlyIncome": 5800.0,
+        "NumberOfOpenCreditLinesAndLoans": 5.0,
+        "NumberOfTimes90DaysLate": 0.0,
+        "NumberRealEstateLoansOrLines": 1.0,
+        "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+        "NumberOfDependents": 0.0
+      },
+      "standardized_utilization": 33.03420793044352,
+      "raw_utilization_empirical_percentile_in_population": 0.9999455248678978,
+      "fixed_original_X": {
+        "probability_a_current": 0.9987267730546023,
+        "probability_b_previous": 0.0011235575624316137,
+        "absolute_probability_change": 0.9976032154921707,
+        "logit_a_current": 6.664926661069629,
+        "logit_b_previous": -6.790131043505835,
+        "logit_difference": 13.455057704575461,
+        "utilization_coordinate_logit_contribution": 13.452518293513563,
+        "other_coordinates_logit_contribution": 0.0025394110618979227
+      },
+      "own_induced_X": {
+        "probability_a_current": 0.9987267730546023,
+        "probability_b_previous": 0.0011235575624316137,
+        "absolute_probability_change": 0.9976032154921707,
+        "logit_difference": 13.455057704575463,
+        "response_norm_square_correction": 0.0
+      }
+    },
+    {
+      "population_position_zero_based": 1410,
+      "source_csv_row_id": 114779,
+      "historical_label": 1,
+      "responder": false,
+      "epsilon": 0.0,
+      "raw_features": {
+        "RevolvingUtilizationOfUnsecuredLines": 6190.0,
+        "age": 27.0,
+        "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+        "DebtRatio": 0.478532397,
+        "MonthlyIncome": 1280.0,
+        "NumberOfOpenCreditLinesAndLoans": 6.0,
+        "NumberOfTimes90DaysLate": 0.0,
+        "NumberRealEstateLoansOrLines": 0.0,
+        "NumberOfTime60-89DaysPastDueNotWorse": 1.0,
+        "NumberOfDependents": 1.0
+      },
+      "standardized_utilization": 24.058937759173187,
+      "raw_utilization_empirical_percentile_in_population": 0.9998365746036935,
+      "fixed_original_X": {
+        "probability_a_current": 0.9940210472828024,
+        "probability_b_previous": 0.00912160426624712,
+        "absolute_probability_change": 0.9848994430165553,
+        "logit_a_current": 5.113512959039252,
+        "logit_b_previous": -4.687946123153352,
+        "logit_difference": 9.801459082192602,
+        "utilization_coordinate_logit_contribution": 9.797519619942529,
+        "other_coordinates_logit_contribution": 0.003939462250073689
+      },
+      "own_induced_X": {
+        "probability_a_current": 0.9940210472828024,
+        "probability_b_previous": 0.00912160426624712,
+        "absolute_probability_change": 0.9848994430165553,
+        "logit_difference": 9.801459082192604,
+        "response_norm_square_correction": 0.0
+      }
+    },
+    {
+      "population_position_zero_based": 16630,
+      "source_csv_row_id": 2332,
+      "historical_label": 0,
+      "responder": true,
+      "epsilon": 20.00108956199608,
+      "raw_features": {
+        "RevolvingUtilizationOfUnsecuredLines": 6324.0,
+        "age": 59.0,
+        "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+        "DebtRatio": 0.136672851,
+        "MonthlyIncome": 11318.0,
+        "NumberOfOpenCreditLinesAndLoans": 4.0,
+        "NumberOfTimes90DaysLate": 0.0,
+        "NumberRealEstateLoansOrLines": 1.0,
+        "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+        "NumberOfDependents": 1.0
+      },
+      "standardized_utilization": 24.58025817657684,
+      "raw_utilization_empirical_percentile_in_population": 0.9998910497357956,
+      "fixed_original_X": {
+        "probability_a_current": 0.9828979043321656,
+        "probability_b_previous": 0.0025711422320669097,
+        "absolute_probability_change": 0.9803267621000987,
+        "logit_a_current": 4.051304243769053,
+        "logit_b_previous": -5.960830577242877,
+        "logit_difference": 10.012134821011928,
+        "utilization_coordinate_logit_contribution": 10.009816898771538,
+        "other_coordinates_logit_contribution": 0.002317922240390402
+      },
+      "own_induced_X": {
+        "probability_a_current": 0.9617212317004206,
+        "probability_b_previous": 0.000999749081539342,
+        "absolute_probability_change": 0.9607214826188812,
+        "logit_difference": 10.130835218513255,
+        "response_norm_square_correction": 0.11870039750132527
+      }
+    },
+    {
+      "population_position_zero_based": 6557,
+      "source_csv_row_id": 129652,
+      "historical_label": 1,
+      "responder": false,
+      "epsilon": 0.0,
+      "raw_features": {
+        "RevolvingUtilizationOfUnsecuredLines": 3818.0,
+        "age": 39.0,
+        "NumberOfTime30-59DaysPastDueNotWorse": 2.0,
+        "DebtRatio": 1.154265467,
+        "MonthlyIncome": 3668.0,
+        "NumberOfOpenCreditLinesAndLoans": 12.0,
+        "NumberOfTimes90DaysLate": 1.0,
+        "NumberRealEstateLoansOrLines": 2.0,
+        "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+        "NumberOfDependents": 0.0
+      },
+      "standardized_utilization": 14.83078828095332,
+      "raw_utilization_empirical_percentile_in_population": 0.9997820994715912,
+      "fixed_original_X": {
+        "probability_a_current": 0.9595030884437902,
+        "probability_b_previous": 0.053169001209243276,
+        "absolute_probability_change": 0.9063340872345469,
+        "logit_a_current": 3.165189820914629,
+        "logit_b_previous": -2.8796450752095186,
+        "logit_difference": 6.044834896124147,
+        "utilization_coordinate_logit_contribution": 6.039540923058918,
+        "other_coordinates_logit_contribution": 0.005293973065229274
+      },
+      "own_induced_X": {
+        "probability_a_current": 0.9595030884437902,
+        "probability_b_previous": 0.053169001209243276,
+        "absolute_probability_change": 0.9063340872345469,
+        "logit_difference": 6.044834896124147,
+        "response_norm_square_correction": 0.0
+      }
+    }
+  ],
+  "largest_five_own_induced_X_probability_differences": [
+    {
+      "population_position_zero_based": 9287,
+      "source_csv_row_id": 6851,
+      "historical_label": 0,
+      "responder": false,
+      "epsilon": 0.0,
+      "raw_features": {
+        "RevolvingUtilizationOfUnsecuredLines": 8497.0,
+        "age": 28.0,
+        "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+        "DebtRatio": 0.404930184,
+        "MonthlyIncome": 5800.0,
+        "NumberOfOpenCreditLinesAndLoans": 5.0,
+        "NumberOfTimes90DaysLate": 0.0,
+        "NumberRealEstateLoansOrLines": 1.0,
+        "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+        "NumberOfDependents": 0.0
+      },
+      "standardized_utilization": 33.03420793044352,
+      "raw_utilization_empirical_percentile_in_population": 0.9999455248678978,
+      "fixed_original_X": {
+        "probability_a_current": 0.9987267730546023,
+        "probability_b_previous": 0.0011235575624316137,
+        "absolute_probability_change": 0.9976032154921707,
+        "logit_a_current": 6.664926661069629,
+        "logit_b_previous": -6.790131043505835,
+        "logit_difference": 13.455057704575461,
+        "utilization_coordinate_logit_contribution": 13.452518293513563,
+        "other_coordinates_logit_contribution": 0.0025394110618979227
+      },
+      "own_induced_X": {
+        "probability_a_current": 0.9987267730546023,
+        "probability_b_previous": 0.0011235575624316137,
+        "absolute_probability_change": 0.9976032154921707,
+        "logit_difference": 13.455057704575463,
+        "response_norm_square_correction": 0.0
+      }
+    },
+    {
+      "population_position_zero_based": 3104,
+      "source_csv_row_id": 8200,
+      "historical_label": 0,
+      "responder": true,
+      "epsilon": 20.00108956199608,
+      "raw_features": {
+        "RevolvingUtilizationOfUnsecuredLines": 9340.0,
+        "age": 62.0,
+        "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+        "DebtRatio": 0.186907943,
+        "MonthlyIncome": 8233.0,
+        "NumberOfOpenCreditLinesAndLoans": 2.0,
+        "NumberOfTimes90DaysLate": 0.0,
+        "NumberRealEstateLoansOrLines": 1.0,
+        "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+        "NumberOfDependents": 3.0
+      },
+      "standardized_utilization": 36.31385801903515,
+      "raw_utilization_empirical_percentile_in_population": 1.0,
+      "fixed_original_X": {
+        "probability_a_current": 0.9986002750706203,
+        "probability_b_previous": 0.0002692890851841522,
+        "absolute_probability_change": 0.9983309859854361,
+        "logit_a_current": 6.570078835220628,
+        "logit_b_previous": -8.21945576394059,
+        "logit_difference": 14.789534599161218,
+        "utilization_coordinate_logit_contribution": 14.78808998047515,
+        "other_coordinates_logit_contribution": 0.0014446186860688215
+      },
+      "own_induced_X": {
+        "probability_a_current": 0.9968038397421827,
+        "probability_b_previous": 0.00010456143826210318,
+        "absolute_probability_change": 0.9966992783039206,
+        "logit_difference": 14.908234996662546,
+        "response_norm_square_correction": 0.11870039750132527
+      }
+    },
+    {
+      "population_position_zero_based": 1410,
+      "source_csv_row_id": 114779,
+      "historical_label": 1,
+      "responder": false,
+      "epsilon": 0.0,
+      "raw_features": {
+        "RevolvingUtilizationOfUnsecuredLines": 6190.0,
+        "age": 27.0,
+        "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+        "DebtRatio": 0.478532397,
+        "MonthlyIncome": 1280.0,
+        "NumberOfOpenCreditLinesAndLoans": 6.0,
+        "NumberOfTimes90DaysLate": 0.0,
+        "NumberRealEstateLoansOrLines": 0.0,
+        "NumberOfTime60-89DaysPastDueNotWorse": 1.0,
+        "NumberOfDependents": 1.0
+      },
+      "standardized_utilization": 24.058937759173187,
+      "raw_utilization_empirical_percentile_in_population": 0.9998365746036935,
+      "fixed_original_X": {
+        "probability_a_current": 0.9940210472828024,
+        "probability_b_previous": 0.00912160426624712,
+        "absolute_probability_change": 0.9848994430165553,
+        "logit_a_current": 5.113512959039252,
+        "logit_b_previous": -4.687946123153352,
+        "logit_difference": 9.801459082192602,
+        "utilization_coordinate_logit_contribution": 9.797519619942529,
+        "other_coordinates_logit_contribution": 0.003939462250073689
+      },
+      "own_induced_X": {
+        "probability_a_current": 0.9940210472828024,
+        "probability_b_previous": 0.00912160426624712,
+        "absolute_probability_change": 0.9848994430165553,
+        "logit_difference": 9.801459082192604,
+        "response_norm_square_correction": 0.0
+      }
+    },
+    {
+      "population_position_zero_based": 16630,
+      "source_csv_row_id": 2332,
+      "historical_label": 0,
+      "responder": true,
+      "epsilon": 20.00108956199608,
+      "raw_features": {
+        "RevolvingUtilizationOfUnsecuredLines": 6324.0,
+        "age": 59.0,
+        "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+        "DebtRatio": 0.136672851,
+        "MonthlyIncome": 11318.0,
+        "NumberOfOpenCreditLinesAndLoans": 4.0,
+        "NumberOfTimes90DaysLate": 0.0,
+        "NumberRealEstateLoansOrLines": 1.0,
+        "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+        "NumberOfDependents": 1.0
+      },
+      "standardized_utilization": 24.58025817657684,
+      "raw_utilization_empirical_percentile_in_population": 0.9998910497357956,
+      "fixed_original_X": {
+        "probability_a_current": 0.9828979043321656,
+        "probability_b_previous": 0.0025711422320669097,
+        "absolute_probability_change": 0.9803267621000987,
+        "logit_a_current": 4.051304243769053,
+        "logit_b_previous": -5.960830577242877,
+        "logit_difference": 10.012134821011928,
+        "utilization_coordinate_logit_contribution": 10.009816898771538,
+        "other_coordinates_logit_contribution": 0.002317922240390402
+      },
+      "own_induced_X": {
+        "probability_a_current": 0.9617212317004206,
+        "probability_b_previous": 0.000999749081539342,
+        "absolute_probability_change": 0.9607214826188812,
+        "logit_difference": 10.130835218513255,
+        "response_norm_square_correction": 0.11870039750132527
+      }
+    },
+    {
+      "population_position_zero_based": 6557,
+      "source_csv_row_id": 129652,
+      "historical_label": 1,
+      "responder": false,
+      "epsilon": 0.0,
+      "raw_features": {
+        "RevolvingUtilizationOfUnsecuredLines": 3818.0,
+        "age": 39.0,
+        "NumberOfTime30-59DaysPastDueNotWorse": 2.0,
+        "DebtRatio": 1.154265467,
+        "MonthlyIncome": 3668.0,
+        "NumberOfOpenCreditLinesAndLoans": 12.0,
+        "NumberOfTimes90DaysLate": 1.0,
+        "NumberRealEstateLoansOrLines": 2.0,
+        "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+        "NumberOfDependents": 0.0
+      },
+      "standardized_utilization": 14.83078828095332,
+      "raw_utilization_empirical_percentile_in_population": 0.9997820994715912,
+      "fixed_original_X": {
+        "probability_a_current": 0.9595030884437902,
+        "probability_b_previous": 0.053169001209243276,
+        "absolute_probability_change": 0.9063340872345469,
+        "logit_a_current": 3.165189820914629,
+        "logit_b_previous": -2.8796450752095186,
+        "logit_difference": 6.044834896124147,
+        "utilization_coordinate_logit_contribution": 6.039540923058918,
+        "other_coordinates_logit_contribution": 0.005293973065229274
+      },
+      "own_induced_X": {
+        "probability_a_current": 0.9595030884437902,
+        "probability_b_previous": 0.053169001209243276,
+        "absolute_probability_change": 0.9063340872345469,
+        "logit_difference": 6.044834896124147,
+        "response_norm_square_correction": 0.0
+      }
+    }
+  ],
+  "scope": [
+    "Stored cycle only; no fitting or new trajectory.",
+    "Single in-sample population; simulated responses; not measured real behavior or real-world default risk.",
+    "Coordinate decomposition is an exact algebraic identity within this specified model.",
+    "No automatic deletion, winsorization, alternative preprocessing or threshold scan."
+  ],
+  "source_endpoint_sha256": "ef9889e390a3f927d3d4c63f1ee4bd021a09078becadba04851e30cceb994d95",
+  "fixed_original_X_linear_coordinate_decomposition": {
+    "utilization_coordinate": {
+      "signed": {
+        "mean": -0.0028678332813383226,
+        "min": -0.009347215516811848,
+        "p01": -0.009347215516811848,
+        "p50": -0.0086903505764744,
+        "p90": -0.007762907624279916,
+        "p99": -0.007145247766025506,
+        "max": 14.78808998047515
+      },
+      "absolute": {
+        "mean": 0.014261224040446495,
+        "min": 0.0009513315335388752,
+        "p01": 0.007220634023963181,
+        "p50": 0.008695375058948764,
+        "p90": 0.009330631845166568,
+        "p99": 0.009347215516811848,
+        "max": 14.78808998047515
+      }
+    },
+    "all_other_coordinates": {
+      "signed": {
+        "mean": 0.004563748132092716,
+        "min": -0.0070866194172987985,
+        "p01": 0.0011486383176421882,
+        "p50": 0.004049834353671022,
+        "p90": 0.007109842505099423,
+        "p99": 0.011902872572810207,
+        "max": 0.04278964250264016
+      },
+      "absolute": {
+        "mean": 0.004568447951482966,
+        "min": 1.717020633204558e-05,
+        "p01": 0.0011808825838990355,
+        "p50": 0.004050414480392175,
+        "p90": 0.007109842505099423,
+        "p99": 0.011902872572810207,
+        "max": 0.04278964250264016
+      }
+    },
+    "identity_max_absolute_residual": 1.734723475976807e-18,
+    "scope": "Additive logit decomposition only. No feature removal, refit, counterfactual probability or new trajectory."
+  }
+}

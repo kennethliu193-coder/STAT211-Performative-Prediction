@@ -1,0 +1,13 @@
+{
+  "data_sha256": "1bd46da486a5708c58c7b01a034fae2a13b327f6f7b62ea7ba4fe3b5824b24ac",
+  "rows_raw": 150000,
+  "rows_complete": 120269,
+  "population_n": 18357,
+  "baseline_loss": 0.637629507680819,
+  "independent_inner_solves": 15467,
+  "max_inner_gradient": 3.182539735219203e-12,
+  "pilot_trajectories_replayed": 144,
+  "phase2_conditions_replayed": 90,
+  "threshold_brackets_verified": 24,
+  "elapsed_seconds": 156.95531630516052
+}

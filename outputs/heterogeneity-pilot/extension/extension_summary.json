@@ -1,0 +1,18 @@
+{
+  "new_question": "Does response-data assignment alter RRM stability under identical coefficient histogram and identical coefficient-label joint distribution?",
+  "primary_conditions": 98,
+  "independent_endpoint_audits": 98,
+  "independent_full_replays": 8,
+  "regularization_conditions": 24,
+  "max_primary_gradient": 9.671265524535677e-13,
+  "max_independent_endpoint_distance": 7.127212195387571e-11,
+  "max_fixed_endpoint_cold_residual": 5.934132593443632e-07,
+  "max_cycle_pair_residual": 6.284813387901176e-08,
+  "marginal_histogram_identical": true,
+  "joint_coefficient_label_identical": true,
+  "mean5_high_score_outcome": "fixed",
+  "mean5_low_score_outcome": "two_cycle",
+  "mean5_random_fixed_count": 12,
+  "toy_critical_c": 0.25144708410372396,
+  "novelty_status": "Narrow candidate contribution; no literature-priority certification."
+}

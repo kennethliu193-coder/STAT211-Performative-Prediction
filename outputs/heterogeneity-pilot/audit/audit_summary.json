@@ -1,0 +1,23 @@
+{
+  "pilot_trajectories_independently_replayed": 144,
+  "phase2_conditions_independently_replayed": 396,
+  "original_phase2_counts": {
+    "fixed": 293,
+    "two_cycle": 54,
+    "budget": 49
+  },
+  "audited_phase2_counts": {
+    "fixed": 293,
+    "two_cycle": 54,
+    "budget": 49
+  },
+  "changed_classifications": 0,
+  "threshold_brackets_verified": 24,
+  "max_pilot_loss_difference": 1.652951435726635e-07,
+  "max_pilot_accuracy_difference": 0.0,
+  "max_cold_start_fixed_point_distance": 6.242717750128256e-12,
+  "max_stationarity_gradient": 1.5249902577708918e-13,
+  "max_corrected_production_difference": 6.243458269688226e-12,
+  "max_jacobian_element_error_at_h_1e5": 2.4379316743150525e-07,
+  "toy_grid_conditions": 36
+}

@@ -1,0 +1,27 @@
+{
+  "independent_optimizer_loss_difference": 1.2212453270876722e-15,
+  "independent_optimizer_parameter_difference": 1.6904586069242051e-07,
+  "upstream_preprocessing_n": 18357,
+  "lbfgs_success": true,
+  "upstream_preprocessing_baseline_loss_difference": 0.0,
+  "long_run_diagnostics": [
+    {
+      "epsilon": 30.0,
+      "fraction": 0.25,
+      "rounds": 500,
+      "tail20_min_residual": 0.041566865765189184,
+      "tail20_max_residual": 0.04156686579277324,
+      "tail20_max_two_step_distance": 1.5958522442955732e-10,
+      "tail20_mean_loss": 0.6382576841793824
+    },
+    {
+      "epsilon": 100.0,
+      "fraction": 0.5,
+      "rounds": 500,
+      "tail20_min_residual": 0.04650429053739073,
+      "tail20_max_residual": 0.04650429103750123,
+      "tail20_max_two_step_distance": 7.54867137530587e-10,
+      "tail20_mean_loss": 0.6408897219613987
+    }
+  ]
+}
